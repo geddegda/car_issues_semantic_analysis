@@ -12,35 +12,38 @@ class SupportRequest(BaseModel):
     priority: Literal["low", "medium", "high"]
     rationale: str
 
-llm_instructions = "Extract the support request into the schema. identify customer name and product if you can, look at previous support cases, assess priority and give the rationale for the priority you have decided. Use the high priority sparingly only in the worst case"
+llm_instructions = "Extract the support request into the schema. Identify customer name and look at Vector Store tool results only to assess priority. Tell me where you have found clues in the vector store so a human can double check. Don't make stuff up. Use High priority sparingly."
 
-with open("uploads/customer_issues_1000.csv", "r") as f:
-    data = csv.DictReader(f)
-    complaints = [ [{"role":"system","content": llm_instructions}, {"role":"user", "content": row['Customer']+" "+row['issue description']}] for row in data]
-
-async def make_api_call_to_gpt(prompt):
-    tools_ = [
+tools = [
             {
-                "type":"file_search", "vector_store_ids": ["vs_phx_7254v5b466qsredtyl4c62nf1uzi9d916n2dn4as1brz8oyv"]
+                "type":"file_search", "vector_store_ids": ["vs_phx_vfei0ws6hdxb7nvsplnk7lrkoovniblmzoyidpi8vrpvxcsx"]
             },
-    ]
+]
 
-    #using a random waiting time to pause coroutines and spread them out over 30s so we dont spam endpoint and get throttled
-    await asyncio.sleep(round(random.uniform(0, 30),1))
+with open("uploads/automotive_customer_queries.csv", "r") as f:
+    data = csv.DictReader(f)
+    complaints = [ [{"role":"system","content": llm_instructions}, {"role":"user", "content": row['customer']+" "+row['description']}] for row in data]
+
+
+
+async def make_api_call_to_gpt(prompt, tools):
+
+    #using a random waiting time to pause coroutines and spread them out over so we dont spam endpoint and get throttled
+    await asyncio.sleep(round(random.uniform(0, 10),1))
 
     response = await configurations.client.responses.parse(
         model="openai.gpt-oss-120b",
         input=prompt,
-        tools=tools_,
+        tools=tools,
         text_format=SupportRequest,
     )
     return response.output_parsed
 
-async def main(inputs):
-    tasks = [make_api_call_to_gpt(prompt) for prompt in inputs]
+async def main(inputs, tools):
+    tasks = [make_api_call_to_gpt(prompt, tools) for prompt in inputs]
     return await asyncio.gather(*tasks)
 
-complaints_assessments = asyncio.run(main(complaints[0:999]))
+complaints_assessments = asyncio.run(main(complaints[0:20], tools))
 
 prio_customers = [{"customer":complaint_assessment.customer_name, 
                         "product":complaint_assessment.product,
@@ -49,6 +52,7 @@ prio_customers = [{"customer":complaint_assessment.customer_name,
                         for complaint_assessment in complaints_assessments if complaint_assessment.priority == "high"]
 
 print(f"My agent has done his triage, and has found {len(prio_customers)} issues of HIGH priority based on his RAG augmented opinion out of a total of {len(complaints_assessments)}\n")
-print("With these guys:\n")
+
 for cust in prio_customers:
-    print(cust["customer"])
+    print(f"Prio: {cust["priority"]}, Customer: {cust["customer"]}, rationale:{cust["rationale"]}")
+    print("\n")
