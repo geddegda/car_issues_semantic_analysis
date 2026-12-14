@@ -1,8 +1,8 @@
 import configurations
 import asyncio
+import random
 from pydantic import BaseModel
 from typing_extensions import Literal
-import backoff
 import csv
 import openai
 
@@ -18,13 +18,15 @@ with open("uploads/customer_issues_1000.csv", "r") as f:
     data = csv.DictReader(f)
     complaints = [ [{"role":"system","content": llm_instructions}, {"role":"user", "content": row['Customer']+" "+row['issue description']}] for row in data]
 
-@backoff.on_exception(backoff.expo, openai.RateLimitError, max_time=30)
 async def make_api_call_to_gpt(prompt):
     tools_ = [
             {
                 "type":"file_search", "vector_store_ids": ["vs_phx_7254v5b466qsredtyl4c62nf1uzi9d916n2dn4as1brz8oyv"]
             },
     ]
+
+    #using a random waiting time to pause coroutines and spread them out over 30s so we dont spam endpoint and get throttled
+    await asyncio.sleep(round(random.uniform(0, 30),1))
 
     response = await configurations.client.responses.parse(
         model="openai.gpt-oss-120b",
@@ -38,7 +40,7 @@ async def main(inputs):
     tasks = [make_api_call_to_gpt(prompt) for prompt in inputs]
     return await asyncio.gather(*tasks)
 
-complaints_assessments = asyncio.run(main(complaints[0:80]))
+complaints_assessments = asyncio.run(main(complaints[0:999]))
 
 prio_customers = [{"customer":complaint_assessment.customer_name, 
                         "product":complaint_assessment.product,
