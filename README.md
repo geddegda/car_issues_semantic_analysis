@@ -1,5 +1,6 @@
 # Semantic Analysis
 We semantically analyse input complaints and triage them ready for further human action
+inputs are located in the uploads folder
 
 Install
 python -m venv .env
