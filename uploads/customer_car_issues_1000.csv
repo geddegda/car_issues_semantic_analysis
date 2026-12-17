@@ -1,0 +1,1001 @@
+customer,submodule,description
+isaac.green@kramerica.org,starter motor,"With my Hyundai i30: I have a complete no-start in the supermarket car park. The electrics work fine, but there's no cranking—just a whirring from the starter motor."
+michael_baker@tyrell.com,radiator,"I noticed a small puddle of coloured fluid under the front bumper after parking. Looking under the bonnet, the radiator looks damp along the bottom seam."
+ldiaz@vandelay.com,clutch assembly,"In my BYD Seal, the pedal shudders when I pull away in traffic and there's a faint burning smell after hill starts. Definitely seems like the clutch assembly."
+aria_king@soylent.com,water pump,I heard a rattling noise near the timing cover and spotted dried coolant crust below the pulley. Looks like the water pump is weeping.
+john.collins@cyberdyne.net,brake caliper,"On my Hyundai i30, I hear a steady squeal from the rear wheel even when I'm not pressing the pedal, and the fuel economy has dropped. I think a brake caliper is binding."
+scarlett.white@treyresearch.net,AC compressor,"My Nissan Qashqai: when I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+james.jones1@umbrellacorp.org,radiator,"In my Renault Megane, I noticed a small puddle of coloured fluid under the front bumper after parking. Looking under the bonnet, the radiator looks damp along the bottom seam."
+morgan.admin@woodgrove.org,alternator,"There's a faint whining noise from the front of the engine that rises with RPM, and my battery keeps going flat overnight. Could it be the alternator?"
+isabella.telecom@weyland.co.uk,shock absorber,"With my BYD Seal: under braking, the nose dips sharply and the steering feels less planted over potholes. I'd like the shock absorbers inspected."
+blake.ramirez@blueyonder.com,ABS module,"With my Vauxhall Corsa: the ABS light stays on permanently after startup, though normal braking still feels okay. I'd like the ABS module scanned for faults."
+eanderson@soylent.com,alternator,"After driving for twenty minutes, all the interior lights flicker and the voltage drops. It feels like an alternator issue."
+chris.scott59@vandelay.com,catalytic converter,"It failed the emissions test at the last check with high readings, even though it runs smoothly. Might need a new catalytic converter."
+dylan.murphy25@peterman.net,AC compressor,"When I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+mwright@oscorp.net,ignition coil,"After driving through heavy rain, the car started running very roughly and chugging at low revs. Possibly moisture in an ignition coil."
+andrew.king2@florrick.net,thermostat,The temperature gauge takes ages to reach normal and the cabin heater only blows lukewarm air. I think the thermostat is stuck open.
+robert.telecom@fourthcoffee.co,brake pads,"My Mazda 3: there's a rough grinding sound from the front wheels under light braking, and lots of dark dust on the alloys. The brake pads probably need changing."
+owen.clark@hooli.xyz,battery,"The interior lights barely come on when I unlock the doors in the morning, and it won't start without a booster pack. Definitely seems like a weak battery."
+daniel.voice@dundermifflin.com,ABS module,With my BYD Atto 3: the ABS and traction control warning lights both came on after a wet drive and haven't turned off since. I think the ABS module needs checking.
+sophia.nguyen46@sabre.io,alternator,"There's a faint whining noise from the front of the engine that rises with RPM, and my battery keeps going flat overnight. Could it be the alternator?"
+swright@soylent.com,fuel injector,The engine idles roughly at the lights and there's a faint smell of unburnt fuel from the exhaust. I suspect a leaking fuel injector.
+henry_taylor@dundermifflin.com,oxygen sensor,The exhaust smells a bit richer than usual at idle and the revs fluctuate slightly when warm. I suspect a lazy oxygen sensor.
+avery.peterson@blueyonder.com,thermostat,"On the motorway the engine warms up fine, then suddenly spikes toward hot before dropping back down. It seems like the thermostat is sticking."
+lpeterson@treyresearch.net,spark plug,The engine stumbled slightly a couple of times on the motorway and then cleared up. I'd like to have each spark plug checked.
+matthew.helpdesk@litware.io,starter motor,"On my Ford Focus, when I turn the key I just hear a single loud click from the engine bay and nothing turns over. The dash lights are bright, so I think it's the starter motor."
+liam_turner@initech.net,brake pads,Stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected.
+victoria.brown38@endframe.net,ignition coil,"On my Vauxhall Corsa, the check engine light came on right as the engine developed a stumble during acceleration. I suspect an ignition coil."
+casey.flores59@aperture.org,catalytic converter,"The car feels down on power above 3,000 RPM and the emissions warning light is illuminated. I'm worried the catalytic converter is partially blocked."
+mason.evans23@initech.net,battery,"The interior lights barely come on when I unlock the doors in the morning, and it won't start without a booster pack. Definitely seems like a weak battery."
+ajones@peterman.net,clutch assembly,My Mercedes A-Class: the biting point is right at the very top of the pedal travel and the pedal feels unusually heavy. Time to look at the clutch assembly.
+aaron_miller@adventureworks.io,alternator,"On my Skoda Octavia, there's a faint whining noise from the front of the engine that rises with RPM, and my battery keeps going flat overnight. Could it be the alternator?"
+lauren_smith@starkindustries.co,clutch assembly,The pedal shudders when I pull away in traffic and there's a faint burning smell after hill starts. Definitely seems like the clutch assembly.
+lucas.parker24@massivedynamic.com,alternator,My lights went faint on the dual carriageway and the radio cut out before the engine stalled. I think the alternator has failed.
+evelyn.nelson@globex.io,ignition coil,"The engine misfires badly under load, especially when overtaking or climbing a hill, and the amber engine light is flashing. I think an ignition coil has failed."
+dylan_hall@northwind.com,water pump,I heard a rattling noise near the timing cover and spotted dried coolant crust below the pulley. Looks like the water pump is weeping.
+david.hall@umbrellacorp.org,battery,"If I leave the car parked for more than two days, the battery goes completely flat and needs a jump start."
+megan.it@hooli.xyz,fuel injector,"With my Mercedes A-Class: I'm hearing a loud ticking sound from the top of the engine that wasn't there before, and my MPG has dropped noticeably. Maybe a noisy fuel injector?"
+mia.nguyen@sterlingcooper.com,fuel injector,"On my Nissan Qashqai, I'm hearing a loud ticking sound from the top of the engine that wasn't there before, and my MPG has dropped noticeably. Maybe a noisy fuel injector?"
+cameron.admin@contoso.org,thermostat,"The heater blows cold whenever I'm cruising at steady speed, and fuel economy has dropped slightly. I suspect the thermostat isn't closing properly."
+aria.murphy@woodgrove.org,water pump,Coolant is leaking slowly from the side of the engine block right after I switch off. Could the water pump seal be gone?
+anthony.hall@blueyonder.com,fuel pump,"It struggles to start when the tank is below a quarter full, and sputters slightly going uphill. Feels like a fuel pump problem."
+evelyn.adams58@tailspintoys.com,spark plug,"There's an occasional misfire when accelerating in a high gear, though it idles smoothly. Could be a fouled spark plug."
+theodore.moore69@florrick.net,alternator,My lights went faint on the dual carriageway and the radio cut out before the engine stalled. I think the alternator has failed.
+mgutierrez@massivedynamic.com,catalytic converter,"With my Renault Clio: there's a noticeable rotten-egg smell coming from the exhaust after a brisk drive, and the engine feels slightly choked on the bypass. Possibly the catalytic converter."
+nathan.adams@weyland.co.uk,brake caliper,"In my Volvo XC40, there's a slight dampness of brake fluid around the rear wheel arch and the pedal feels a bit spongy. Could the brake caliper seal be leaking?"
+isaac.morales@tyrell.com,cooling fan,There's a loud humming vibration from the front grille whenever the AC is on or the BYD Seal sits at lights. It sounds like the cooling fan is unbalanced.
+ashley.cruz79@piedpiper.io,catalytic converter,I'm hearing a metallic rattling sound from underneath the car whenever I go over bumps or rev lightly at idle. I think the catalytic converter core is loose.
+abigail_diaz@florrick.net,catalytic converter,"There's a noticeable rotten-egg smell coming from the exhaust after a brisk drive, and the engine feels slightly choked on the bypass. Possibly the catalytic converter."
+ethan_mitchell@endframe.net,alternator,"On my Toyota Corolla, my lights went faint on the dual carriageway and the radio cut out before the engine stalled. I think the alternator has failed."
+jamie.voice@aperture.org,AC compressor,"In my Mazda 3, the vents blow cool for a few minutes and then turn warm again in slow traffic. Maybe the AC compressor is cycling too often or failing."
+leo.walker@soylent.com,clutch assembly,It's become really difficult to get the car into first or reverse when stopped at the lights. It feels like the clutch assembly isn't disengaging properly.
+matthew.peterson77@kramerica.org,oxygen sensor,There's a slight hesitation when cold and the emissions light won't clear. Could the oxygen sensor be faulty?
+aria.jackson13@acmecorp.com,alternator,"There's a faint whining noise from the front of the engine that rises with RPM, and my battery keeps going flat overnight. Could it be the alternator?"
+hayden.thompson96@sterlingcooper.com,shock absorber,"In my Toyota Corolla, under braking, the nose dips sharply and the steering feels less planted over potholes. I'd like the shock absorbers inspected."
+amanda.helpdesk@starkindustries.co,AC compressor,I pressed the AC button on a warm afternoon and only hot air came out of the vents. I can't hear the AC compressor clutch engaging.
+emartin@northwind.com,AC compressor,"On my Seat Leon, when I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+megan_thompson@acmecorp.com,starter motor,"I have a complete no-start in the supermarket car park. The electrics work fine, but there's no cranking—just a whirring from the starter motor."
+avery.telecom@vandelay.com,fuel pump,"My Ford Focus: it struggles to start when the tank is below a quarter full, and sputters slightly going uphill. Feels like a fuel pump problem."
+megan_nguyen@aviato.co,ABS module,"Under gentle braking on dry tarmac at low speed, the pedal suddenly pulses and makes a buzzing noise. It seems like the ABS module is triggering falsely."
+emma.hernandez98@northwind.com,thermostat,"The heater blows cold whenever I'm cruising at steady speed, and fuel economy has dropped slightly. I suspect the thermostat isn't closing properly."
+grace.lopez16@soylent.com,starter motor,There's a brief grinding sound right as the engine catches on a cold start. I'm worried the starter motor gear is sticking.
+sebastian.it@globex.io,brake pads,"There's a rough grinding sound from the front wheels under light braking, and lots of dark dust on the alloys. The brake pads probably need changing."
+robert.turner@aperture.org,fuel injector,"On my BMW 3 Series, I'm hearing a loud ticking sound from the top of the engine that wasn't there before, and my MPG has dropped noticeably. Maybe a noisy fuel injector?"
+lucas.it@blackmesa.io,brake pads,"On my Kia Sportage, stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected."
+ashley_torres@globex.io,shock absorber,"With my Audi A4: under braking, the nose dips sharply and the steering feels less planted over potholes. I'd like the shock absorbers inspected."
+aroberts@adventureworks.io,brake caliper,"With my Audi A4: after releasing the handbrake, one rear wheel drags for a moment before letting go with a clunk. Sounds like a seized brake caliper."
+grace.peterson@piedpiper.io,brake caliper,"After releasing the handbrake, one rear wheel drags for a moment before letting go with a clunk. Sounds like a seized brake caliper."
+aria.edwards52@adventureworks.io,brake pads,Stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected.
+adavis@blueyonder.com,thermostat,My Fiat 500: the temperature gauge takes ages to reach normal and the cabin heater only blows lukewarm air. I think the thermostat is stuck open.
+ryan.rivera96@kramerica.org,water pump,Coolant is leaking slowly from the side of the engine block right after I switch off. Could the water pump seal be gone?
+drew_collins@lexcorp.com,oxygen sensor,"In my Peugeot 208, the exhaust smells a bit richer than usual at idle and the revs fluctuate slightly when warm. I suspect a lazy oxygen sensor."
+jturner@initech.net,AC compressor,I pressed the AC button on a warm afternoon and only hot air came out of the vents. I can't hear the AC compressor clutch engaging.
+luke.admin@massivedynamic.com,AC compressor,The vents blow cool for a few minutes and then turn warm again in slow traffic. Maybe the AC compressor is cycling too often or failing.
+sophia.voice@northwind.com,alternator,"There's a faint whining noise from the front of the engine that rises with RPM, and my battery keeps going flat overnight. Could it be the alternator?"
+jayden.martin30@blueyonder.com,brake caliper,"The car pulls noticeably to the left when I brake firmly, and the front-left wheel feels much hotter than the others after a drive. Maybe a sticking brake caliper?"
+blake_parker@vandelay.com,brake master cylinder,"The brake pedal feels soft and spongy even after the system was bled, and there's no obvious leak at the wheels. Could it be the brake master cylinder?"
+luke.green@oscorp.net,fuel pump,"My Opel Astra: it struggles to start when the tank is below a quarter full, and sputters slightly going uphill. Feels like a fuel pump problem."
+grace.robinson37@tailspintoys.com,thermostat,"In my Volvo XC40, on the motorway the engine warms up fine, then suddenly spikes toward hot before dropping back down. It seems like the thermostat is sticking."
+evelyn_young@weyland.co.uk,catalytic converter,"In my Audi A4, there's a noticeable rotten-egg smell coming from the exhaust after a brisk drive, and the engine feels slightly choked on the bypass. Possibly the catalytic converter."
+michael.evans@peterman.net,brake master cylinder,"With my Vauxhall Corsa: when I hold my foot on the brake at traffic lights, the pedal slowly sinks toward the floor. I suspect the brake master cylinder is bypassing internally."
+anthony_gonzalez@woodgrove.org,cooling fan,"The temperature climbs as soon as I hit stop-start traffic, even though it stays completely normal on the open road. I can't hear the cooling fan kicking in."
+theodore.peterson70@blueyonder.com,fuel injector,It runs on what feels like three cylinders for the first minute after a cold start before smoothing out. Looks like a sticky fuel injector.
+amanda.mitchell5@fabrikam.net,spark plug,My Hyundai i30: cold starts take much longer than usual and the engine hiccups at low RPM. It's probably overdue a new set of spark plugs.
+cgomez@fabrikam.net,catalytic converter,"In my Renault Megane, the car feels down on power above 3,000 RPM and the emissions warning light is illuminated. I'm worried the catalytic converter is partially blocked."
+asher.ops@cyberdyne.net,cooling fan,"As soon as I start the engine from cold, the cooling fan runs loudly at full speed and doesn't shut off until I turn the ignition off."
+harper.cruz13@sterlingcooper.com,brake caliper,"On my Opel Astra, I hear a steady squeal from the rear wheel even when I'm not pressing the pedal, and the fuel economy has dropped. I think a brake caliper is binding."
+luke.harris@raviga.com,ignition coil,"After driving through heavy rain, the car started running very roughly and chugging at low revs. Possibly moisture in an ignition coil."
+luke.moore97@kramerica.org,starter motor,It takes three or four turns of the key before the engine finally cranks. The starter motor sounds sluggish and hesitant every morning.
+hannah_roberts@piedpiper.io,ignition coil,"After driving through heavy rain, the car started running very roughly and chugging at low revs. Possibly moisture in an ignition coil."
+jgreen@blackmesa.io,brake master cylinder,"With my Mercedes A-Class: when I hold my foot on the brake at traffic lights, the pedal slowly sinks toward the floor. I suspect the brake master cylinder is bypassing internally."
+ella.helpdesk@globex.io,cooling fan,"The temperature climbs as soon as I hit stop-start traffic, even though it stays completely normal on the open road. I can't hear the cooling fan kicking in."
+asher.netops@kramerica.org,water pump,My Toyota Corolla: coolant is leaking slowly from the side of the engine block right after I switch off. Could the water pump seal be gone?
+jordan_stewart@fourthcoffee.co,fuel injector,"Under light throttle around 40 mph, the car surges and feels jerky, and the check engine light flashed briefly. Could be a clogged fuel injector."
+luke.adams@wayneenterprises.com,oxygen sensor,"On my Skoda Octavia, my fuel economy has dropped significantly over the last few weeks and the check engine light is on solid. A code reader hinted at the oxygen sensor."
+lharris@endframe.net,water pump,There's a steady chirp from the belt area and a tiny trickle of coolant underneath the engine. A friend mentioned it might be the water pump.
+john.cook7@oscorp.net,fuel pump,"The engine cranks normally but refuses to fire, and I can't hear the usual brief hum from the back seat when I turn the key. I think the fuel pump is dead."
+aaron.rogers@woodgrove.org,fuel pump,The engine stalled twice at low speed and took ten minutes before it would restart. There's a loud whining coming from near the tank—probably the fuel pump.
+hannah.thomas61@lexcorp.com,fuel injector,With my Renault Clio: the engine idles roughly at the lights and there's a faint smell of unburnt fuel from the exhaust. I suspect a leaking fuel injector.
+jking@fourthcoffee.co,battery,The engine cranks very slowly on cold mornings and the trip computer resets itself. It looks like the battery is on its way out.
+emma.voice@wayneenterprises.com,thermostat,"In my Skoda Octavia, the heater blows cold whenever I'm cruising at steady speed, and fuel economy has dropped slightly. I suspect the thermostat isn't closing properly."
+crogers@florrick.net,alternator,My lights went faint on the dual carriageway and the radio cut out before the engine stalled. I think the alternator has failed.
+lucas.thomas@piedpiper.io,battery,"In my Renault Megane, I noticed some white powdery corrosion around the terminals, and the stop-start system hasn't worked in weeks. The battery might need replacing."
+ethan_hall@northwind.com,spark plug,The engine stumbled slightly a couple of times on the motorway and then cleared up. I'd like to have each spark plug checked.
+jessica.sanchez41@tyrell.com,fuel injector,My Renault Clio: the engine idles roughly at the lights and there's a faint smell of unburnt fuel from the exhaust. I suspect a leaking fuel injector.
+nathan.phillips59@hooli.xyz,battery,The engine cranks very slowly on cold mornings and the trip computer resets itself. It looks like the battery is on its way out.
+rmurphy@litware.io,fuel pump,"It struggles to start when the tank is below a quarter full, and sputters slightly going uphill. Feels like a fuel pump problem."
+droberts@aviato.co,cooling fan,"With my Hyundai i30: as soon as I start the engine from cold, the cooling fan runs loudly at full speed and doesn't shut off until I turn the ignition off."
+hayden.netops@endframe.net,water pump,There's a steady chirp from the belt area and a tiny trickle of coolant underneath the engine. A friend mentioned it might be the water pump.
+grace.support@tyrell.com,brake master cylinder,I noticed a damp trail of fluid down the bulkhead just below the reservoir. I'm worried the brake master cylinder is leaking.
+henry_mitchell@tailspintoys.com,fuel pump,"Under hard acceleration on the slip road, the car hesitates and loses power as if it's starved of fuel. Maybe the fuel pump is weakening."
+andrew.lopez64@fourthcoffee.co,starter motor,"With my Toyota Corolla: when I turn the key I just hear a single loud click from the engine bay and nothing turns over. The dash lights are bright, so I think it's the starter motor."
+aclark@raviga.com,brake caliper,"I hear a steady squeal from the rear wheel even when I'm not pressing the pedal, and the fuel economy has dropped. I think a brake caliper is binding."
+josiah.rogers@treyresearch.net,alternator,"There's a faint whining noise from the front of the engine that rises with RPM, and my battery keeps going flat overnight. Could it be the alternator?"
+aria_lopez@treyresearch.net,clutch assembly,The pedal shudders when I pull away in traffic and there's a faint burning smell after hill starts. Definitely seems like the clutch assembly.
+andrew.harris12@contoso.org,water pump,Coolant is leaking slowly from the side of the engine block right after I switch off. Could the water pump seal be gone?
+elijah.it@aviato.co,AC compressor,With my Opel Astra: the vents blow cool for a few minutes and then turn warm again in slow traffic. Maybe the AC compressor is cycling too often or failing.
+henry.cook46@contoso.org,catalytic converter,I'm hearing a metallic rattling sound from underneath the car whenever I go over bumps or rev lightly at idle. I think the catalytic converter core is loose.
+harper_morris@initech.net,battery,"The interior lights barely come on when I unlock the doors in the morning, and it won't start without a booster pack. Definitely seems like a weak battery."
+isabella.smith@treyresearch.net,AC compressor,The vents blow cool for a few minutes and then turn warm again in slow traffic. Maybe the AC compressor is cycling too often or failing.
+bking@dundermifflin.com,radiator,"The temperature gauge crept up into the red while stuck in traffic, and there was a faint sweet smell coming from the radiator."
+dscott@starkindustries.co,battery,My Peugeot 208: the engine cranks very slowly on cold mornings and the trip computer resets itself. It looks like the battery is on its way out.
+cgomez@fourthcoffee.co,oxygen sensor,"The engine warning light came on after a long motorway run, though the car still drives normally. It might be the downstream oxygen sensor."
+liam_ortiz@initech.net,clutch assembly,It's become really difficult to get the car into first or reverse when stopped at the lights. It feels like the clutch assembly isn't disengaging properly.
+bevans@starkindustries.co,brake pads,I'm getting a high-pitched metallic screech every time I slow down for a junction. I think the brake pads are worn down to the indicators.
+abigail.hernandez64@sterlingcooper.com,thermostat,"On the motorway the engine warms up fine, then suddenly spikes toward hot before dropping back down. It seems like the thermostat is sticking."
+isabella.helpdesk@blackmesa.io,radiator,"The temperature gauge crept up into the red while stuck in traffic, and there was a faint sweet smell coming from the radiator."
+hsanchez@massivedynamic.com,AC compressor,With my BYD Atto 3: I pressed the AC button on a warm afternoon and only hot air came out of the vents. I can't hear the AC compressor clutch engaging.
+christopher.admin@massivedynamic.com,starter motor,"I have a complete no-start in the supermarket car park. The electrics work fine, but there's no cranking—just a whirring from the starter motor."
+lucas.nelson@florrick.net,brake pads,"On my Honda Civic, I get a single chirp when braking at the end of my street after a wet night, and the front brake pads look very thin through the wheel spokes."
+lwright@northwind.com,clutch assembly,"When I accelerate hard in third or fourth gear, the engine revs jump up without the car picking up speed. I think the clutch assembly is slipping."
+riley.wright27@weyland.co.uk,ABS module,My dashboard lit up with the ABS warning symbol and the speedometer briefly dropped to zero. Could be an issue with the ABS module.
+victoria_brown@wayneenterprises.com,brake master cylinder,"Braking feels inconsistent—sometimes firm, sometimes dropping low before catching. It feels like a failing brake master cylinder."
+lbrown@oscorp.net,alternator,"The battery warning light keeps flickering on the dash while driving, and the headlights dim noticeably at idle. I suspect the alternator isn't charging properly."
+evelyn_hall@piedpiper.io,AC compressor,I pressed the AC button on a warm afternoon and only hot air came out of the vents. I can't hear the AC compressor clutch engaging.
+cjackson@massivedynamic.com,spark plug,The engine stumbled slightly a couple of times on the motorway and then cleared up. I'd like to have each spark plug checked.
+leo.helpdesk@woodgrove.org,fuel pump,"Under hard acceleration on the slip road, the car hesitates and loses power as if it's starved of fuel. Maybe the fuel pump is weakening."
+avery.voice@wayneenterprises.com,water pump,"In my Ford Focus, coolant is leaking slowly from the side of the engine block right after I switch off. Could the water pump seal be gone?"
+victoria.support@vandelay.com,alternator,"In my BYD Atto 3, after driving for twenty minutes, all the interior lights flicker and the voltage drops. It feels like an alternator issue."
+william_lee@woodgrove.org,clutch assembly,The pedal shudders when I pull away in traffic and there's a faint burning smell after hill starts. Definitely seems like the clutch assembly.
+chall@massivedynamic.com,fuel injector,"On my Opel Astra, I'm hearing a loud ticking sound from the top of the engine that wasn't there before, and my MPG has dropped noticeably. Maybe a noisy fuel injector?"
+rachel.perez48@dundermifflin.com,shock absorber,"In my BYD Seal, under braking, the nose dips sharply and the steering feels less planted over potholes. I'd like the shock absorbers inspected."
+sophia.walker35@dundermifflin.com,brake master cylinder,I noticed a damp trail of fluid down the bulkhead just below the reservoir. I'm worried the brake master cylinder is leaking.
+emily.wright4@vandelay.com,ABS module,The ABS and traction control warning lights both came on after a wet drive and haven't turned off since. I think the ABS module needs checking.
+jrivera@lockhartgardner.org,brake master cylinder,I noticed a damp trail of fluid down the bulkhead just below the reservoir. I'm worried the brake master cylinder is leaking.
+jessica.admin@prestige.com,cooling fan,"My BYD Seal: while waiting in a drive-thru, the overheat warning chimed and the cooling fan wasn't spinning at all."
+rflores@cyberdyne.net,battery,"In my BYD Seal, the engine cranks very slowly on cold mornings and the trip computer resets itself. It looks like the battery is on its way out."
+mason.martinez71@woodgrove.org,battery,"The interior lights barely come on when I unlock the doors in the morning, and it won't start without a booster pack. Definitely seems like a weak battery."
+david_gutierrez@weyland.co.uk,cooling fan,"While waiting in a drive-thru, the overheat warning chimed and the cooling fan wasn't spinning at all."
+harper.morgan47@fourthcoffee.co,ignition coil,"After driving through heavy rain, the Ford Focus started running very roughly and chugging at low revs. Possibly moisture in an ignition coil."
+david_adams@tyrell.com,battery,"With my Mazda 3: the interior lights barely come on when I unlock the doors in the morning, and it won't start without a booster pack. Definitely seems like a weak battery."
+rachel.taylor89@prestige.com,alternator,My lights went faint on the dual carriageway and the radio cut out before the engine stalled. I think the alternator has failed.
+evelyn.netops@acmecorp.com,water pump,There's a steady chirp from the belt area and a tiny trickle of coolant underneath the engine. A friend mentioned it might be the water pump.
+aria.cruz58@aviato.co,starter motor,There's a brief grinding sound right as the engine catches on a cold start. I'm worried the starter motor gear is sticking.
+daniel.cruz@weyland.co.uk,oxygen sensor,My Volkswagen Golf: there's a slight hesitation when cold and the emissions light won't clear. Could the oxygen sensor be faulty?
+william.rodriguez@dundermifflin.com,ignition coil,"In my Ford Focus, the engine misfires badly under load, especially when overtaking or climbing a hill, and the amber engine light is flashing. I think an ignition coil has failed."
+tgarcia@northwind.com,water pump,I heard a rattling noise near the timing cover and spotted dried coolant crust below the pulley. Looks like the water pump is weeping.
+isabella.torres49@piedpiper.io,ignition coil,"After driving through heavy rain, the Volkswagen Golf started running very roughly and chugging at low revs. Possibly moisture in an ignition coil."
+gabriel_cook@weyland.co.uk,clutch assembly,"When I accelerate hard in third or fourth gear, the engine revs jump up without the car picking up speed. I think the clutch assembly is slipping."
+scarlett.support@aperture.org,alternator,My lights went faint on the dual carriageway and the radio cut out before the engine stalled. I think the alternator has failed.
+blake_torres@cyberdyne.net,AC compressor,I pressed the AC button on a warm afternoon and only hot air came out of the vents. I can't hear the AC compressor clutch engaging.
+michael_nguyen@fabrikam.net,brake caliper,"My BMW 3 Series: after releasing the handbrake, one rear wheel drags for a moment before letting go with a clunk. Sounds like a seized brake caliper."
+jamie.white36@contoso.org,fuel pump,The engine stalled twice at low speed and took ten minutes before it would restart. There's a loud whining coming from near the tank—probably the fuel pump.
+nathan.hill61@soylent.com,shock absorber,With my BYD Seal: there's a dull clunking noise from the front corner over rough tarmac and the tyre edge is wearing unevenly. Could be a bad shock absorber.
+jayden.helpdesk@contoso.org,starter motor,"When I turn the key I just hear a single loud click from the engine bay and nothing turns over. The dash lights are bright, so I think it's the starter motor."
+jcarter@piedpiper.io,fuel pump,"It struggles to start when the tank is below a quarter full, and sputters slightly going uphill. Feels like a fuel pump problem."
+hyoung@blueyonder.com,radiator,"In my Kia Sportage, I noticed a small puddle of coloured fluid under the front bumper after parking. Looking under the bonnet, the radiator looks damp along the bottom seam."
+jayden.nguyen49@piedpiper.io,catalytic converter,I'm hearing a metallic rattling sound from underneath the car whenever I go over bumps or rev lightly at idle. I think the catalytic converter core is loose.
+ethan.hall28@lexcorp.com,oxygen sensor,The exhaust smells a bit richer than usual at idle and the revs fluctuate slightly when warm. I suspect a lazy oxygen sensor.
+ava.hill90@soylent.com,catalytic converter,"My Vauxhall Corsa: it failed the emissions test at the last check with high readings, even though it runs smoothly. Might need a new catalytic converter."
+ashley_flores@initech.net,brake pads,Stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected.
+blake.davis24@hooli.xyz,thermostat,"In my BYD Seal, on the motorway the engine warms up fine, then suddenly spikes toward hot before dropping back down. It seems like the thermostat is sticking."
+gabriel.turner66@sterlingcooper.com,fuel pump,"In my Mercedes A-Class, the engine cranks normally but refuses to fire, and I can't hear the usual brief hum from the back seat when I turn the key. I think the fuel pump is dead."
+carter.wright@oscorp.net,fuel injector,"Under light throttle around 40 mph, the car surges and feels jerky, and the check engine light flashed briefly. Could be a clogged fuel injector."
+lucas.gutierrez@woodgrove.org,brake caliper,"I hear a steady squeal from the rear wheel even when I'm not pressing the pedal, and the fuel economy has dropped. I think a brake caliper is binding."
+apeterson@globex.io,oxygen sensor,My fuel economy has dropped significantly over the last few weeks and the check engine light is on solid. A code reader hinted at the oxygen sensor.
+daniel.moore13@treyresearch.net,brake pads,Stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected.
+agarcia@prestige.com,catalytic converter,"My Hyundai i30: it failed the emissions test at the last check with high readings, even though it runs smoothly. Might need a new catalytic converter."
+anthony_harris@massivedynamic.com,fuel injector,"My Hyundai i30: I'm hearing a loud ticking sound from the top of the engine that wasn't there before, and my MPG has dropped noticeably. Maybe a noisy fuel injector?"
+evelyn_miller@soylent.com,battery,"I noticed some white powdery corrosion around the terminals, and the stop-start system hasn't worked in weeks. The battery might need replacing."
+jack.scott@northwind.com,alternator,"With my Peugeot 208: the battery warning light keeps flickering on the dash while driving, and the headlights dim noticeably at idle. I suspect the alternator isn't charging properly."
+victoria_murphy@fourthcoffee.co,ABS module,"Under gentle braking on dry tarmac at low speed, the pedal suddenly pulses and makes a buzzing noise. It seems like the ABS module is triggering falsely."
+jayden.it@globex.io,clutch assembly,The biting point is right at the very top of the pedal travel and the pedal feels unusually heavy. Time to look at the clutch assembly.
+mmorris@globex.io,shock absorber,There's a dull clunking noise from the front corner over rough tarmac and the tyre edge is wearing unevenly. Could be a bad shock absorber.
+scarlett.it@initech.net,starter motor,"In my Audi A4, it takes three or four turns of the key before the engine finally cranks. The starter motor sounds sluggish and hesitant every morning."
+henry.admin@aperture.org,oxygen sensor,There's a slight hesitation when cold and the emissions light won't clear. Could the oxygen sensor be faulty?
+ella.phillips96@initech.net,alternator,"There's a faint whining noise from the front of the engine that rises with RPM, and my battery keeps going flat overnight. Could it be the alternator?"
+hayden.netops@dundermifflin.com,water pump,I heard a rattling noise near the timing cover and spotted dried coolant crust below the pulley. Looks like the water pump is weeping.
+chloe.admin@contoso.org,fuel pump,The engine stalled twice at low speed and took ten minutes before it would restart. There's a loud whining coming from near the tank—probably the fuel pump.
+anthony_gutierrez@sterlingcooper.com,fuel pump,"Under hard acceleration on the slip road, the car hesitates and loses power as if it's starved of fuel. Maybe the fuel pump is weakening."
+josiah.ops@contoso.org,radiator,"The temperature gauge crept up into the red while stuck in traffic, and there was a faint sweet smell coming from the radiator."
+taylor.murphy@umbrellacorp.org,alternator,"After driving for twenty minutes, all the interior lights flicker and the voltage drops. It feels like an alternator issue."
+leo.netops@tyrell.com,fuel injector,"In my Ford Focus, it runs on what feels like three cylinders for the first minute after a cold start before smoothing out. Looks like a sticky fuel injector."
+daniel.netops@woodgrove.org,fuel pump,"Under hard acceleration on the slip road, the Hyundai i30 hesitates and loses power as if it's starved of fuel. Maybe the fuel pump is weakening."
+smartin@northwind.com,oxygen sensor,My fuel economy has dropped significantly over the last few weeks and the check engine light is on solid. A code reader hinted at the oxygen sensor.
+rachel.ops@piedpiper.io,fuel pump,"On my Honda Civic, it struggles to start when the tank is below a quarter full, and sputters slightly going uphill. Feels like a fuel pump problem."
+victoria.voice@initech.net,radiator,"On my BYD Atto 3, steam started coming from behind the front grille on the bypass. I pulled over straight away and saw coolant dripping from the radiator."
+victoria.rivera40@adventureworks.io,ignition coil,The check engine light came on right as the engine developed a stumble during acceleration. I suspect an ignition coil.
+emily.voice@acmecorp.com,ignition coil,The check engine light came on right as the engine developed a stumble during acceleration. I suspect an ignition coil.
+jessica.moore65@pearsonspecter.com,ignition coil,"My BMW 3 Series: the engine misfires badly under load, especially when overtaking or climbing a hill, and the amber engine light is flashing. I think an ignition coil has failed."
+owen_gonzalez@peterman.net,fuel injector,"I'm hearing a loud ticking sound from the top of the engine that wasn't there before, and my MPG has dropped noticeably. Maybe a noisy fuel injector?"
+jordan.admin@wayneenterprises.com,battery,"I noticed some white powdery corrosion around the terminals, and the stop-start system hasn't worked in weeks. The battery might need replacing."
+matthew_campbell@raviga.com,radiator,"I noticed a small puddle of coloured fluid under the front bumper after parking. Looking under the bonnet, the radiator looks damp along the bottom seam."
+drew.telecom@tailspintoys.com,catalytic converter,"With my Ford Focus: the car feels down on power above 3,000 RPM and the emissions warning light is illuminated. I'm worried the catalytic converter is partially blocked."
+evelyn.gutierrez87@northwind.com,ABS module,My Vauxhall Corsa: my dashboard lit up with the ABS warning symbol and the speedometer briefly dropped to zero. Could be an issue with the ABS module.
+chris.admin@raviga.com,fuel pump,"Under hard acceleration on the slip road, the car hesitates and loses power as if it's starved of fuel. Maybe the fuel pump is weakening."
+ahernandez@adventureworks.io,starter motor,There's a brief grinding sound right as the engine catches on a cold start. I'm worried the starter motor gear is sticking.
+noah.torres60@aperture.org,cooling fan,There's a loud humming vibration from the front grille whenever the AC is on or the Skoda Octavia sits at lights. It sounds like the cooling fan is unbalanced.
+evelyn.gonzalez74@fourthcoffee.co,clutch assembly,It's become really difficult to get the car into first or reverse when stopped at the lights. It feels like the clutch assembly isn't disengaging properly.
+john_white@starkindustries.co,thermostat,"On the motorway the engine warms up fine, then suddenly spikes toward hot before dropping back down. It seems like the thermostat is sticking."
+olivia.ramirez@northwind.com,ABS module,"The ABS light stays on permanently after startup, though normal braking still feels okay. I'd like the ABS module scanned for faults."
+mia_harris@pearsonspecter.com,spark plug,"There's an occasional misfire when accelerating in a high gear, though it idles smoothly. Could be a fouled spark plug."
+ashley_lopez@blueyonder.com,brake master cylinder,"When I hold my foot on the brake at traffic lights, the pedal slowly sinks toward the floor. I suspect the brake master cylinder is bypassing internally."
+liam.nguyen@sterlingcooper.com,spark plug,Cold starts take much longer than usual and the engine hiccups at low RPM. It's probably overdue a new set of spark plugs.
+victoria_taylor@fourthcoffee.co,AC compressor,The vents blow cool for a few minutes and then turn warm again in slow traffic. Maybe the AC compressor is cycling too often or failing.
+jack.turner18@piedpiper.io,shock absorber,"In my BYD Seal, I noticed an oily stain running down the body of the rear strut while checking my tyre pressures. Looks like the shock absorber is leaking."
+hannah_bailey@weyland.co.uk,ignition coil,The check engine light came on right as the engine developed a stumble during acceleration. I suspect an ignition coil.
+liam.adams22@vandelay.com,brake pads,"There's a rough grinding sound from the front wheels under light braking, and lots of dark dust on the alloys. The brake pads probably need changing."
+lmurphy@globex.io,thermostat,"On the motorway the engine warms up fine, then suddenly spikes toward hot before dropping back down. It seems like the thermostat is sticking."
+scarlett.telecom@sabre.io,ignition coil,"The engine misfires badly under load, especially when overtaking or climbing a hill, and the amber engine light is flashing. I think an ignition coil has failed."
+owen.ops@globex.io,clutch assembly,"When I accelerate hard in third or fourth gear, the engine revs jump up without the car picking up speed. I think the clutch assembly is slipping."
+aflores@kramerica.org,water pump,"In my Seat Leon, the engine overheats within ten minutes of city driving, even though the radiator feels cool. I'm worried the water pump isn't circulating coolant."
+chris.martin33@blueyonder.com,water pump,I heard a rattling noise near the timing cover and spotted dried coolant crust below the pulley. Looks like the water pump is weeping.
+ewright@oscorp.net,thermostat,"In my Toyota Corolla, the heater blows cold whenever I'm cruising at steady speed, and fuel economy has dropped slightly. I suspect the thermostat isn't closing properly."
+joshua_thompson@treyresearch.net,brake master cylinder,"The brake pedal feels soft and spongy even after the system was bled, and there's no obvious leak at the wheels. Could it be the brake master cylinder?"
+james.gonzalez@lexcorp.com,starter motor,"I have a complete no-start in the supermarket car park. The electrics work fine, but there's no cranking—just a whirring from the starter motor."
+henry.lewis53@fabrikam.net,cooling fan,"With my Volkswagen Golf: while waiting in a drive-thru, the overheat warning chimed and the cooling fan wasn't spinning at all."
+blake.allen94@kramerica.org,AC compressor,"In my Renault Clio, there's a loud rattling whine from the engine bay whenever the air conditioning is switched on, and it stops as soon as I turn AC off. Sounds like the AC compressor."
+john.murphy@kramerica.org,starter motor,"My Volkswagen Golf: I have a complete no-start in the supermarket car park. The electrics work fine, but there's no cranking—just a whirring from the starter motor."
+cameron_martin@lockhartgardner.org,ignition coil,"On my Mazda 3, it shakes noticeably at idle and lacks power when pulling away from a roundabout. A garage previously mentioned the ignition coil pack might be getting weak."
+jwilson@blueyonder.com,AC compressor,"There's a loud rattling whine from the engine bay whenever the air conditioning is switched on, and it stops as soon as I turn AC off. Sounds like the AC compressor."
+asmith@blueyonder.com,ignition coil,"In my BMW 3 Series, it shakes noticeably at idle and lacks power when pulling away from a roundabout. A garage previously mentioned the ignition coil pack might be getting weak."
+mgutierrez@adventureworks.io,spark plug,The car feels sluggish off the line and fuel consumption has crept up over the past month. I think the spark plugs are worn out.
+gabriel.gutierrez@aperture.org,fuel injector,The engine idles roughly at the lights and there's a faint smell of unburnt fuel from the exhaust. I suspect a leaking fuel injector.
+mia.collins15@blueyonder.com,brake master cylinder,"Braking feels inconsistent—sometimes firm, sometimes dropping low before catching. It feels like a failing brake master cylinder."
+owen.green3@northwind.com,AC compressor,"There's a loud rattling whine from the engine bay whenever the air conditioning is switched on, and it stops as soon as I turn AC off. Sounds like the AC compressor."
+jedwards@tailspintoys.com,water pump,"My Fiat 500: the engine overheats within ten minutes of city driving, even though the radiator feels cool. I'm worried the water pump isn't circulating coolant."
+jayden_walker@kramerica.org,catalytic converter,"There's a noticeable rotten-egg smell coming from the exhaust after a brisk drive, and the engine feels slightly choked on the bypass. Possibly the catalytic converter."
+emma.voice@adventureworks.io,shock absorber,"In my Volkswagen Golf, I noticed an oily stain running down the body of the rear strut while checking my tyre pressures. Looks like the shock absorber is leaking."
+andrew.telecom@lexcorp.com,oxygen sensor,"In my Mercedes A-Class, my fuel economy has dropped significantly over the last few weeks and the check engine light is on solid. A code reader hinted at the oxygen sensor."
+eanderson@massivedynamic.com,alternator,"After driving for twenty minutes, all the interior lights flicker and the voltage drops. It feels like an alternator issue."
+andrew.ramirez51@massivedynamic.com,fuel injector,"Under light throttle around 40 mph, the car surges and feels jerky, and the check engine light flashed briefly. Could be a clogged fuel injector."
+john_carter@fabrikam.net,brake caliper,"After releasing the handbrake, one rear wheel drags for a moment before letting go with a clunk. Sounds like a seized brake caliper."
+crogers@dundermifflin.com,battery,"With my BMW 3 Series: I noticed some white powdery corrosion around the terminals, and the stop-start system hasn't worked in weeks. The battery might need replacing."
+anthony.ops@blueyonder.com,brake caliper,"I hear a steady squeal from the rear wheel even when I'm not pressing the pedal, and the fuel economy has dropped. I think a brake caliper is binding."
+anthony.peterson98@cyberdyne.net,cooling fan,"The temperature climbs as soon as I hit stop-start traffic, even though it stays completely normal on the open road. I can't hear the cooling fan kicking in."
+michael.support@vandelay.com,battery,"The interior lights barely come on when I unlock the doors in the morning, and it won't start without a booster pack. Definitely seems like a weak battery."
+scarlett.cooper@tyrell.com,oxygen sensor,"On my Nissan Qashqai, my fuel economy has dropped significantly over the last few weeks and the check engine light is on solid. A code reader hinted at the oxygen sensor."
+lwilliams@sabre.io,ignition coil,"After driving through heavy rain, the Audi A4 started running very roughly and chugging at low revs. Possibly moisture in an ignition coil."
+john.jones13@vandelay.com,alternator,My Renault Megane: my lights went faint on the dual carriageway and the radio cut out before the engine stalled. I think the alternator has failed.
+ashley.sanchez@sabre.io,spark plug,"My Skoda Octavia: there's an occasional misfire when accelerating in a high gear, though it idles smoothly. Could be a fouled spark plug."
+casey.support@pearsonspecter.com,fuel pump,The engine stalled twice at low speed and took ten minutes before it would restart. There's a loud whining coming from near the tank—probably the fuel pump.
+chris.helpdesk@treyresearch.net,brake caliper,There's a slight dampness of brake fluid around the rear wheel arch and the pedal feels a bit spongy. Could the brake caliper seal be leaking?
+logan.admin@sabre.io,brake pads,Stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected.
+asher.turner@adventureworks.io,battery,"If I leave the Peugeot 208 parked for more than two days, the battery goes completely flat and needs a jump start."
+evelyn_cook@pearsonspecter.com,fuel pump,"It struggles to start when the tank is below a quarter full, and sputters slightly going uphill. Feels like a fuel pump problem."
+isabella.voice@endframe.net,water pump,"With my Mercedes A-Class: the engine overheats within ten minutes of city driving, even though the radiator feels cool. I'm worried the water pump isn't circulating coolant."
+chloe.rivera74@massivedynamic.com,cooling fan,"While waiting in a drive-thru, the overheat warning chimed and the cooling fan wasn't spinning at all."
+theodore.morales82@aperture.org,clutch assembly,It's become really difficult to get the car into first or reverse when stopped at the lights. It feels like the clutch assembly isn't disengaging properly.
+aaron.wright15@dundermifflin.com,ignition coil,"After driving through heavy rain, the car started running very roughly and chugging at low revs. Possibly moisture in an ignition coil."
+isabella.johnson42@sabre.io,brake pads,Stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected.
+rachel.netops@cyberdyne.net,fuel injector,It runs on what feels like three cylinders for the first minute after a cold start before smoothing out. Looks like a sticky fuel injector.
+mia.hill@tyrell.com,alternator,My lights went faint on the dual carriageway and the radio cut out before the engine stalled. I think the alternator has failed.
+thomas.garcia10@vandelay.com,brake caliper,"With my Vauxhall Corsa: I hear a steady squeal from the rear wheel even when I'm not pressing the pedal, and the fuel economy has dropped. I think a brake caliper is binding."
+aaron.helpdesk@tyrell.com,spark plug,"There's an occasional misfire when accelerating in a high gear, though it idles smoothly. Could be a fouled spark plug."
+lincoln.allen75@massivedynamic.com,alternator,"On my Fiat 500, after driving for twenty minutes, all the interior lights flicker and the voltage drops. It feels like an alternator issue."
+jcarter@oscorp.net,brake caliper,"In my Honda Civic, the car pulls noticeably to the left when I brake firmly, and the front-left wheel feels much hotter than the others after a drive. Maybe a sticking brake caliper?"
+aflores@prestige.com,oxygen sensor,The exhaust smells a bit richer than usual at idle and the revs fluctuate slightly when warm. I suspect a lazy oxygen sensor.
+avery.johnson54@woodgrove.org,thermostat,"On the motorway the engine warms up fine, then suddenly spikes toward hot before dropping back down. It seems like the thermostat is sticking."
+riley.morris@lexcorp.com,thermostat,"My car overheated on a short hill climb, and the top radiator hose was boiling hot while the bottom hose stayed cold. Probably a faulty thermostat."
+jaxon.jones34@starkindustries.co,clutch assembly,My Seat Leon: the biting point is right at the very top of the pedal travel and the pedal feels unusually heavy. Time to look at the clutch assembly.
+ethompson@initech.net,brake pads,Stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected.
+dthomas@aviato.co,battery,The engine cranks very slowly on cold mornings and the trip computer resets itself. It looks like the battery is on its way out.
+cnguyen@hooli.xyz,spark plug,"There's an occasional misfire when accelerating in a high gear, though it idles smoothly. Could be a fouled spark plug."
+imurphy@lockhartgardner.org,fuel pump,"Under hard acceleration on the slip road, the car hesitates and loses power as if it's starved of fuel. Maybe the fuel pump is weakening."
+avery.wilson@pearsonspecter.com,brake pads,"I get a single chirp when braking at the end of my street after a wet night, and the front brake pads look very thin through the wheel spokes."
+liam.diaz@lexcorp.com,oxygen sensor,My Renault Megane: my fuel economy has dropped significantly over the last few weeks and the check engine light is on solid. A code reader hinted at the oxygen sensor.
+henry.telecom@cyberdyne.net,ignition coil,"On my Skoda Octavia, it shakes noticeably at idle and lacks power when pulling away from a roundabout. A garage previously mentioned the ignition coil pack might be getting weak."
+jordan.nguyen@lexcorp.com,AC compressor,The vents blow cool for a few minutes and then turn warm again in slow traffic. Maybe the AC compressor is cycling too often or failing.
+sevans@piedpiper.io,water pump,"On my BYD Atto 3, the engine overheats within ten minutes of city driving, even though the radiator feels cool. I'm worried the water pump isn't circulating coolant."
+liam.wright19@fourthcoffee.co,catalytic converter,"It failed the emissions test at the last check with high readings, even though it runs smoothly. Might need a new catalytic converter."
+megan_green@sterlingcooper.com,oxygen sensor,"The engine warning light came on after a long motorway run, though the car still drives normally. It might be the downstream oxygen sensor."
+emma.smith@cyberdyne.net,cooling fan,There's a loud humming vibration from the front grille whenever the AC is on or the car sits at lights. It sounds like the cooling fan is unbalanced.
+victoria_harris@raviga.com,cooling fan,"As soon as I start the engine from cold, the cooling fan runs loudly at full speed and doesn't shut off until I turn the ignition off."
+david.edwards@contoso.org,starter motor,It takes three or four turns of the key before the engine finally cranks. The starter motor sounds sluggish and hesitant every morning.
+isaac.carter58@piedpiper.io,brake master cylinder,I noticed a damp trail of fluid down the bulkhead just below the reservoir. I'm worried the brake master cylinder is leaking.
+sarah.peterson5@northwind.com,brake master cylinder,"The brake pedal feels soft and spongy even after the system was bled, and there's no obvious leak at the wheels. Could it be the brake master cylinder?"
+john.jones@prestige.com,fuel injector,"On my Renault Megane, I'm hearing a loud ticking sound from the top of the engine that wasn't there before, and my MPG has dropped noticeably. Maybe a noisy fuel injector?"
+mason.thomas@umbrellacorp.org,fuel pump,"Under hard acceleration on the slip road, the car hesitates and loses power as if it's starved of fuel. Maybe the fuel pump is weakening."
+isabella_morris@blueyonder.com,radiator,My coolant level drops every couple of weeks and I can see a small damp patch on the fins of the radiator.
+aria.sanchez36@pearsonspecter.com,alternator,"There's a faint whining noise from the front of the engine that rises with RPM, and my battery keeps going flat overnight. Could it be the alternator?"
+jaxon.ops@sterlingcooper.com,shock absorber,"The car bounces two or three times after going over a speed bump, and feels floaty on winding country roads. I suspect a worn shock absorber."
+robert.roberts8@endframe.net,fuel injector,"I'm hearing a loud ticking sound from the top of the engine that wasn't there before, and my MPG has dropped noticeably. Maybe a noisy fuel injector?"
+hayden.reyes73@hooli.xyz,thermostat,"On the motorway the engine warms up fine, then suddenly spikes toward hot before dropping back down. It seems like the thermostat is sticking."
+mia.young@weyland.co.uk,brake master cylinder,"With my Seat Leon: braking feels inconsistent—sometimes firm, sometimes dropping low before catching. It feels like a failing brake master cylinder."
+chloe.admin@massivedynamic.com,cooling fan,There's a loud humming vibration from the front grille whenever the AC is on or the Skoda Octavia sits at lights. It sounds like the cooling fan is unbalanced.
+morgan.lewis@massivedynamic.com,shock absorber,There's a dull clunking noise from the front corner over rough tarmac and the tyre edge is wearing unevenly. Could be a bad shock absorber.
+john.hernandez49@florrick.net,oxygen sensor,"The engine warning light came on after a long motorway run, though the car still drives normally. It might be the downstream oxygen sensor."
+abigail.admin@florrick.net,fuel pump,"Under hard acceleration on the slip road, the car hesitates and loses power as if it's starved of fuel. Maybe the fuel pump is weakening."
+parker_perez@fabrikam.net,catalytic converter,I'm hearing a metallic rattling sound from underneath the car whenever I go over bumps or rev lightly at idle. I think the catalytic converter core is loose.
+daniel.wright98@wayneenterprises.com,water pump,Coolant is leaking slowly from the side of the engine block right after I switch off. Could the water pump seal be gone?
+blake.lee@florrick.net,fuel pump,"It struggles to start when the tank is below a quarter full, and sputters slightly going uphill. Feels like a fuel pump problem."
+mia.ops@dundermifflin.com,cooling fan,"In my Ford Focus, as soon as I start the engine from cold, the cooling fan runs loudly at full speed and doesn't shut off until I turn the ignition off."
+croberts@northwind.com,thermostat,"In my Hyundai i30, on the motorway the engine warms up fine, then suddenly spikes toward hot before dropping back down. It seems like the thermostat is sticking."
+william_peterson@umbrellacorp.org,shock absorber,"Under braking, the nose dips sharply and the steering feels less planted over potholes. I'd like the shock absorbers inspected."
+scarlett.telecom@peterman.net,cooling fan,"In my Mercedes A-Class, the temperature climbs as soon as I hit stop-start traffic, even though it stays completely normal on the open road. I can't hear the cooling fan kicking in."
+thomas_hernandez@lockhartgardner.org,thermostat,"With my Skoda Octavia: on the motorway the engine warms up fine, then suddenly spikes toward hot before dropping back down. It seems like the thermostat is sticking."
+creyes@starkindustries.co,ABS module,"Under gentle braking on dry tarmac at low speed, the pedal suddenly pulses and makes a buzzing noise. It seems like the ABS module is triggering falsely."
+theodore_garcia@endframe.net,fuel injector,The engine idles roughly at the lights and there's a faint smell of unburnt fuel from the exhaust. I suspect a leaking fuel injector.
+parker.martinez79@endframe.net,brake master cylinder,"Braking feels inconsistent—sometimes firm, sometimes dropping low before catching. It feels like a failing brake master cylinder."
+ella.reyes27@piedpiper.io,thermostat,"With my Toyota Corolla: the heater blows cold whenever I'm cruising at steady speed, and fuel economy has dropped slightly. I suspect the thermostat isn't closing properly."
+njones@wayneenterprises.com,clutch assembly,"When I accelerate hard in third or fourth gear, the engine revs jump up without the Hyundai i30 picking up speed. I think the clutch assembly is slipping."
+casey.lopez2@woodgrove.org,ABS module,"The ABS light stays on permanently after startup, though normal braking still feels okay. I'd like the ABS module scanned for faults."
+gabriel.ortiz@soylent.com,radiator,"I noticed a small puddle of coloured fluid under the front bumper after parking. Looking under the bonnet, the radiator looks damp along the bottom seam."
+blake.support@fabrikam.net,AC compressor,I pressed the AC button on a warm afternoon and only hot air came out of the vents. I can't hear the AC compressor clutch engaging.
+hannah.support@lockhartgardner.org,thermostat,"In my Mercedes A-Class, the temperature gauge takes ages to reach normal and the cabin heater only blows lukewarm air. I think the thermostat is stuck open."
+aria.garcia46@sabre.io,brake pads,"My Toyota Corolla: there's a rough grinding sound from the front wheels under light braking, and lots of dark dust on the alloys. The brake pads probably need changing."
+daniel_lee@tailspintoys.com,alternator,"My Ford Focus: the battery warning light keeps flickering on the dash while driving, and the headlights dim noticeably at idle. I suspect the alternator isn't charging properly."
+rachel_brown@fabrikam.net,ABS module,"Under gentle braking on dry tarmac at low speed, the pedal suddenly pulses and makes a buzzing noise. It seems like the ABS module is triggering falsely."
+mason.voice@prestige.com,oxygen sensor,There's a slight hesitation when cold and the emissions light won't clear. Could the oxygen sensor be faulty?
+emily_gutierrez@hooli.xyz,AC compressor,"My Renault Clio: there's a loud rattling whine from the engine bay whenever the air conditioning is switched on, and it stops as soon as I turn AC off. Sounds like the AC compressor."
+william.murphy85@raviga.com,battery,"I noticed some white powdery corrosion around the terminals, and the stop-start system hasn't worked in weeks. The battery might need replacing."
+cameron_brown@soylent.com,battery,The engine cranks very slowly on cold mornings and the trip computer resets itself. It looks like the battery is on its way out.
+john.netops@massivedynamic.com,shock absorber,I noticed an oily stain running down the body of the rear strut while checking my tyre pressures. Looks like the shock absorber is leaking.
+luke.collins63@raviga.com,water pump,"On my Volkswagen Golf, the engine overheats within ten minutes of city driving, even though the radiator feels cool. I'm worried the water pump isn't circulating coolant."
+jallen@tyrell.com,brake pads,"On my Toyota Corolla, stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected."
+harper.martin53@lockhartgardner.org,brake pads,Stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected.
+noah.allen@oscorp.net,radiator,"The temperature gauge crept up into the red while stuck in traffic, and there was a faint sweet smell coming from the radiator."
+riley_flores@acmecorp.com,brake master cylinder,"When I hold my foot on the brake at traffic lights, the pedal slowly sinks toward the floor. I suspect the brake master cylinder is bypassing internally."
+caleb_morris@piedpiper.io,brake pads,I'm getting a high-pitched metallic screech every time I slow down for a junction. I think the brake pads are worn down to the indicators.
+elijah.phillips@soylent.com,catalytic converter,"My Nissan Qashqai: it failed the emissions test at the last check with high readings, even though it runs smoothly. Might need a new catalytic converter."
+anthony_harris@woodgrove.org,AC compressor,"There's a loud rattling whine from the engine bay whenever the air conditioning is switched on, and it stops as soon as I turn AC off. Sounds like the AC compressor."
+jamie.perez96@sterlingcooper.com,oxygen sensor,"On my BYD Seal, my fuel economy has dropped significantly over the last few weeks and the check engine light is on solid. A code reader hinted at the oxygen sensor."
+quinn.murphy@raviga.com,radiator,My coolant level drops every couple of weeks and I can see a small damp patch on the fins of the radiator.
+benjamin.netops@litware.io,catalytic converter,I'm hearing a metallic rattling sound from underneath the car whenever I go over bumps or rev lightly at idle. I think the catalytic converter core is loose.
+nathan.it@wayneenterprises.com,cooling fan,There's a loud humming vibration from the front grille whenever the AC is on or the car sits at lights. It sounds like the cooling fan is unbalanced.
+thomas.ops@oscorp.net,water pump,"The engine overheats within ten minutes of city driving, even though the radiator feels cool. I'm worried the water pump isn't circulating coolant."
+jordan.campbell@sterlingcooper.com,shock absorber,I noticed an oily stain running down the body of the rear strut while checking my tyre pressures. Looks like the shock absorber is leaking.
+daniel.edwards@blackmesa.io,shock absorber,There's a dull clunking noise from the front corner over rough tarmac and the tyre edge is wearing unevenly. Could be a bad shock absorber.
+ryan.clark@aviato.co,battery,"With my BYD Atto 3: the interior lights barely come on when I unlock the doors in the morning, and it won't start without a booster pack. Definitely seems like a weak battery."
+jessica_rivera@treyresearch.net,catalytic converter,I'm hearing a metallic rattling sound from underneath the Fiat 500 whenever I go over bumps or rev lightly at idle. I think the catalytic converter core is loose.
+drew.harris@endframe.net,spark plug,"In my Audi A4, there's an occasional misfire when accelerating in a high gear, though it idles smoothly. Could be a fouled spark plug."
+sarah.admin@blackmesa.io,AC compressor,The vents blow cool for a few minutes and then turn warm again in slow traffic. Maybe the AC compressor is cycling too often or failing.
+benjamin.netops@adventureworks.io,clutch assembly,The pedal shudders when I pull away in traffic and there's a faint burning smell after hill starts. Definitely seems like the clutch assembly.
+grace_white@acmecorp.com,shock absorber,My Toyota Corolla: there's a dull clunking noise from the front corner over rough tarmac and the tyre edge is wearing unevenly. Could be a bad shock absorber.
+victoria.rivera@hooli.xyz,ABS module,My Toyota Corolla: the ABS and traction control warning lights both came on after a wet drive and haven't turned off since. I think the ABS module needs checking.
+dclark@northwind.com,fuel injector,"Under light throttle around 40 mph, the car surges and feels jerky, and the check engine light flashed briefly. Could be a clogged fuel injector."
+joshua.miller@tailspintoys.com,brake master cylinder,I noticed a damp trail of fluid down the bulkhead just below the reservoir. I'm worried the brake master cylinder is leaking.
+nathan_baker@acmecorp.com,clutch assembly,The pedal shudders when I pull away in traffic and there's a faint burning smell after hill starts. Definitely seems like the clutch assembly.
+rflores@blueyonder.com,clutch assembly,"When I accelerate hard in third or fourth gear, the engine revs jump up without the car picking up speed. I think the clutch assembly is slipping."
+taylor.support@tyrell.com,radiator,My coolant level drops every couple of weeks and I can see a small damp patch on the fins of the radiator.
+david.jackson@soylent.com,water pump,Coolant is leaking slowly from the side of the engine block right after I switch off. Could the water pump seal be gone?
+myoung@starkindustries.co,water pump,Coolant is leaking slowly from the side of the engine block right after I switch off. Could the water pump seal be gone?
+noah_stewart@kramerica.org,radiator,"On my Toyota Corolla, steam started coming from behind the front grille on the bypass. I pulled over straight away and saw coolant dripping from the radiator."
+aria.bailey53@globex.io,radiator,My Nissan Qashqai: steam started coming from behind the front grille on the bypass. I pulled over straight away and saw coolant dripping from the radiator.
+emma.sanchez50@fabrikam.net,brake master cylinder,"On my Seat Leon, when I hold my foot on the brake at traffic lights, the pedal slowly sinks toward the floor. I suspect the brake master cylinder is bypassing internally."
+michael_scott@adventureworks.io,catalytic converter,"It failed the emissions test at the last check with high readings, even though it runs smoothly. Might need a new catalytic converter."
+ella.ramirez20@endframe.net,starter motor,"I have a complete no-start in the supermarket car park. The electrics work fine, but there's no cranking—just a whirring from the starter motor."
+asher.flores47@globex.io,brake caliper,There's a slight dampness of brake fluid around the rear wheel arch and the pedal feels a bit spongy. Could the brake caliper seal be leaking?
+hayden.support@raviga.com,clutch assembly,It's become really difficult to get the car into first or reverse when stopped at the lights. It feels like the clutch assembly isn't disengaging properly.
+rflores@kramerica.org,cooling fan,"As soon as I start the engine from cold, the cooling fan runs loudly at full speed and doesn't shut off until I turn the ignition off."
+david.collins@woodgrove.org,thermostat,"My Volkswagen Golf overheated on a short hill climb, and the top radiator hose was boiling hot while the bottom hose stayed cold. Probably a faulty thermostat."
+jrobinson@contoso.org,brake master cylinder,"When I hold my foot on the brake at traffic lights, the pedal slowly sinks toward the floor. I suspect the brake master cylinder is bypassing internally."
+ryan_green@aviato.co,brake caliper,"After releasing the handbrake, one rear wheel drags for a moment before letting go with a clunk. Sounds like a seized brake caliper."
+jayden_jones@weyland.co.uk,spark plug,"On my Volvo XC40, the car feels sluggish off the line and fuel consumption has crept up over the past month. I think the spark plugs are worn out."
+andrew.robinson@blueyonder.com,brake caliper,"After releasing the handbrake, one rear wheel drags for a moment before letting go with a clunk. Sounds like a seized brake caliper."
+caleb_ramirez@globex.io,brake master cylinder,"In my BYD Seal, I noticed a damp trail of fluid down the bulkhead just below the reservoir. I'm worried the brake master cylinder is leaking."
+luke.evans94@umbrellacorp.org,spark plug,With my BYD Seal: the car feels sluggish off the line and fuel consumption has crept up over the past month. I think the spark plugs are worn out.
+riley.stewart@acmecorp.com,brake master cylinder,"The brake pedal feels soft and spongy even after the system was bled, and there's no obvious leak at the wheels. Could it be the brake master cylinder?"
+cameron.netops@pearsonspecter.com,ignition coil,"In my Audi A4, the engine misfires badly under load, especially when overtaking or climbing a hill, and the amber engine light is flashing. I think an ignition coil has failed."
+cameron.rogers@lexcorp.com,alternator,"On my Volkswagen Golf, my lights went faint on the dual carriageway and the radio cut out before the engine stalled. I think the alternator has failed."
+jack.roberts58@aviato.co,starter motor,"With my Skoda Octavia: when I turn the key I just hear a single loud click from the engine bay and nothing turns over. The dash lights are bright, so I think it's the starter motor."
+john_martinez@dundermifflin.com,thermostat,"The heater blows cold whenever I'm cruising at steady speed, and fuel economy has dropped slightly. I suspect the thermostat isn't closing properly."
+lauren.netops@starkindustries.co,radiator,"I noticed a small puddle of coloured fluid under the front bumper after parking. Looking under the bonnet, the radiator looks damp along the bottom seam."
+jayden.telecom@cyberdyne.net,AC compressor,My Mercedes A-Class: the vents blow cool for a few minutes and then turn warm again in slow traffic. Maybe the AC compressor is cycling too often or failing.
+chall@hooli.xyz,AC compressor,The vents blow cool for a few minutes and then turn warm again in slow traffic. Maybe the AC compressor is cycling too often or failing.
+amanda.ops@lexcorp.com,shock absorber,"The car bounces two or three times after going over a speed bump, and feels floaty on winding country roads. I suspect a worn shock absorber."
+chris_cooper@starkindustries.co,thermostat,"On the motorway the engine warms up fine, then suddenly spikes toward hot before dropping back down. It seems like the thermostat is sticking."
+hannah.telecom@blueyonder.com,thermostat,"With my Renault Megane: the heater blows cold whenever I'm cruising at steady speed, and fuel economy has dropped slightly. I suspect the thermostat isn't closing properly."
+ryan.adams@aperture.org,AC compressor,"When I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+quinn.helpdesk@initech.net,clutch assembly,The biting point is right at the very top of the pedal travel and the pedal feels unusually heavy. Time to look at the clutch assembly.
+jessica_morgan@treyresearch.net,water pump,There's a steady chirp from the belt area and a tiny trickle of coolant underneath the engine. A friend mentioned it might be the water pump.
+hgonzalez@tailspintoys.com,shock absorber,"Under braking, the nose dips sharply and the steering feels less planted over potholes. I'd like the shock absorbers inspected."
+mhernandez@woodgrove.org,battery,The engine cranks very slowly on cold mornings and the trip computer resets itself. It looks like the battery is on its way out.
+jwilliams@dundermifflin.com,alternator,My Fiat 500: my lights went faint on the dual carriageway and the radio cut out before the engine stalled. I think the alternator has failed.
+ryan.it@dundermifflin.com,starter motor,There's a brief grinding sound right as the engine catches on a cold start. I'm worried the starter motor gear is sticking.
+rachel_reyes@tyrell.com,cooling fan,"My Mazda 3: while waiting in a drive-thru, the overheat warning chimed and the cooling fan wasn't spinning at all."
+luke.taylor74@hooli.xyz,fuel pump,"The engine cranks normally but refuses to fire, and I can't hear the usual brief hum from the back seat when I turn the key. I think the fuel pump is dead."
+cbaker@fabrikam.net,cooling fan,"In my Mercedes A-Class, the temperature climbs as soon as I hit stop-start traffic, even though it stays completely normal on the open road. I can't hear the cooling fan kicking in."
+david_nguyen@weyland.co.uk,thermostat,"My car overheated on a short hill climb, and the top radiator hose was boiling hot while the bottom hose stayed cold. Probably a faulty thermostat."
+isaac_turner@tailspintoys.com,thermostat,With my Mazda 3: the temperature gauge takes ages to reach normal and the cabin heater only blows lukewarm air. I think the thermostat is stuck open.
+parker.campbell@blueyonder.com,ignition coil,"My Fiat 500: the engine misfires badly under load, especially when overtaking or climbing a hill, and the amber engine light is flashing. I think an ignition coil has failed."
+abigail.telecom@blackmesa.io,ignition coil,"After driving through heavy rain, the car started running very roughly and chugging at low revs. Possibly moisture in an ignition coil."
+aflores@vandelay.com,spark plug,The engine stumbled slightly a couple of times on the motorway and then cleared up. I'd like to have each spark plug checked.
+casey.martin33@woodgrove.org,thermostat,The temperature gauge takes ages to reach normal and the cabin heater only blows lukewarm air. I think the thermostat is stuck open.
+jack.miller@starkindustries.co,battery,"On my BYD Seal, I noticed some white powdery corrosion around the terminals, and the stop-start system hasn't worked in weeks. The battery might need replacing."
+victoria.wilson97@lexcorp.com,ignition coil,It shakes noticeably at idle and lacks power when pulling away from a roundabout. A garage previously mentioned the ignition coil pack might be getting weak.
+leo.hernandez74@acmecorp.com,radiator,"With my Peugeot 208: the temperature gauge crept up into the red while stuck in traffic, and there was a faint sweet smell coming from the radiator."
+mbrown@weyland.co.uk,shock absorber,My Volkswagen Golf: I noticed an oily stain running down the body of the rear strut while checking my tyre pressures. Looks like the shock absorber is leaking.
+leo.flores@prestige.com,clutch assembly,"When I accelerate hard in third or fourth gear, the engine revs jump up without the BMW 3 Series picking up speed. I think the clutch assembly is slipping."
+grace.admin@soylent.com,fuel injector,The engine idles roughly at the lights and there's a faint smell of unburnt fuel from the exhaust. I suspect a leaking fuel injector.
+emma.martin@aperture.org,clutch assembly,"When I accelerate hard in third or fourth gear, the engine revs jump up without the car picking up speed. I think the clutch assembly is slipping."
+morgan_hill@aperture.org,battery,"I noticed some white powdery corrosion around the terminals, and the stop-start system hasn't worked in weeks. The battery might need replacing."
+lbailey@florrick.net,clutch assembly,It's become really difficult to get the Volvo XC40 into first or reverse when stopped at the lights. It feels like the clutch assembly isn't disengaging properly.
+theodore.it@woodgrove.org,AC compressor,"When I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+aaron_evans@aperture.org,water pump,My Nissan Qashqai: I heard a rattling noise near the timing cover and spotted dried coolant crust below the pulley. Looks like the water pump is weeping.
+christopher.taylor4@initech.net,brake pads,"There's a rough grinding sound from the front wheels under light braking, and lots of dark dust on the alloys. The brake pads probably need changing."
+henry.lopez10@globex.io,cooling fan,"While waiting in a drive-thru, the overheat warning chimed and the cooling fan wasn't spinning at all."
+riley.netops@lockhartgardner.org,brake caliper,"My Honda Civic: the car pulls noticeably to the left when I brake firmly, and the front-left wheel feels much hotter than the others after a drive. Maybe a sticking brake caliper?"
+casey.netops@oscorp.net,AC compressor,"With my Nissan Qashqai: when I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+ava_martin@aviato.co,catalytic converter,I'm hearing a metallic rattling sound from underneath the Renault Megane whenever I go over bumps or rev lightly at idle. I think the catalytic converter core is loose.
+lucas_martin@soylent.com,fuel pump,The engine stalled twice at low speed and took ten minutes before it would restart. There's a loud whining coming from near the tank—probably the fuel pump.
+chloe_cook@lockhartgardner.org,clutch assembly,The pedal shudders when I pull away in traffic and there's a faint burning smell after hill starts. Definitely seems like the clutch assembly.
+thomas.moore@wayneenterprises.com,starter motor,"When I turn the key I just hear a single loud click from the engine bay and nothing turns over. The dash lights are bright, so I think it's the starter motor."
+dylan.jackson@blackmesa.io,shock absorber,I noticed an oily stain running down the body of the rear strut while checking my tyre pressures. Looks like the shock absorber is leaking.
+asher_king@peterman.net,ABS module,"In my Nissan Qashqai, my dashboard lit up with the ABS warning symbol and the speedometer briefly dropped to zero. Could be an issue with the ABS module."
+leo.gonzalez92@soylent.com,oxygen sensor,"The engine warning light came on after a long motorway run, though the car still drives normally. It might be the downstream oxygen sensor."
+lcruz@blueyonder.com,clutch assembly,It's become really difficult to get the car into first or reverse when stopped at the lights. It feels like the clutch assembly isn't disengaging properly.
+vcollins@treyresearch.net,ABS module,"The ABS light stays on permanently after startup, though normal braking still feels okay. I'd like the ABS module scanned for faults."
+mnguyen@massivedynamic.com,fuel pump,"It struggles to start when the tank is below a quarter full, and sputters slightly going uphill. Feels like a fuel pump problem."
+taylor.adams@aviato.co,oxygen sensor,There's a slight hesitation when cold and the emissions light won't clear. Could the oxygen sensor be faulty?
+jlewis@aperture.org,shock absorber,"The car bounces two or three times after going over a speed bump, and feels floaty on winding country roads. I suspect a worn shock absorber."
+megan.adams@soylent.com,clutch assembly,It's become really difficult to get the car into first or reverse when stopped at the lights. It feels like the clutch assembly isn't disengaging properly.
+hhernandez@raviga.com,brake master cylinder,"On my BMW 3 Series, braking feels inconsistent—sometimes firm, sometimes dropping low before catching. It feels like a failing brake master cylinder."
+jayden.garcia@starkindustries.co,radiator,"The temperature gauge crept up into the red while stuck in traffic, and there was a faint sweet smell coming from the radiator."
+ashley_king@kramerica.org,fuel pump,"Under hard acceleration on the slip road, the car hesitates and loses power as if it's starved of fuel. Maybe the fuel pump is weakening."
+noah.it@lexcorp.com,fuel pump,"The engine cranks normally but refuses to fire, and I can't hear the usual brief hum from the back seat when I turn the key. I think the fuel pump is dead."
+callen@blueyonder.com,cooling fan,There's a loud humming vibration from the front grille whenever the AC is on or the Renault Clio sits at lights. It sounds like the cooling fan is unbalanced.
+ewilliams@contoso.org,ignition coil,"The engine misfires badly under load, especially when overtaking or climbing a hill, and the amber engine light is flashing. I think an ignition coil has failed."
+mwilson@hooli.xyz,thermostat,"In my Ford Focus, on the motorway the engine warms up fine, then suddenly spikes toward hot before dropping back down. It seems like the thermostat is sticking."
+cjones@contoso.org,thermostat,The temperature gauge takes ages to reach normal and the cabin heater only blows lukewarm air. I think the thermostat is stuck open.
+mallen@litware.io,alternator,My lights went faint on the dual carriageway and the radio cut out before the engine stalled. I think the alternator has failed.
+lauren_nelson@cyberdyne.net,brake caliper,My Toyota Corolla: there's a slight dampness of brake fluid around the rear wheel arch and the pedal feels a bit spongy. Could the brake caliper seal be leaking?
+lincoln.cruz@weyland.co.uk,fuel injector,"In my BYD Seal, I'm hearing a loud ticking sound from the top of the engine that wasn't there before, and my MPG has dropped noticeably. Maybe a noisy fuel injector?"
+riley_stewart@aperture.org,ignition coil,It shakes noticeably at idle and lacks power when pulling away from a roundabout. A garage previously mentioned the ignition coil pack might be getting weak.
+ashley.it@soylent.com,radiator,Steam started coming from behind the front grille on the bypass. I pulled over straight away and saw coolant dripping from the radiator.
+matthew_bailey@dundermifflin.com,battery,"If I leave the Vauxhall Corsa parked for more than two days, the battery goes completely flat and needs a jump start."
+william.perez54@initech.net,battery,"My Audi A4: I noticed some white powdery corrosion around the terminals, and the stop-start system hasn't worked in weeks. The battery might need replacing."
+megan.nguyen74@tailspintoys.com,spark plug,"In my BYD Atto 3, cold starts take much longer than usual and the engine hiccups at low RPM. It's probably overdue a new set of spark plugs."
+isabella.campbell@aperture.org,alternator,"After driving for twenty minutes, all the interior lights flicker and the voltage drops. It feels like an alternator issue."
+matthew.ops@globex.io,cooling fan,"As soon as I start the engine from cold, the cooling fan runs loudly at full speed and doesn't shut off until I turn the ignition off."
+ldiaz@adventureworks.io,battery,"I noticed some white powdery corrosion around the terminals, and the stop-start system hasn't worked in weeks. The battery might need replacing."
+theodore.netops@woodgrove.org,fuel injector,It runs on what feels like three cylinders for the first minute after a cold start before smoothing out. Looks like a sticky fuel injector.
+ctorres@piedpiper.io,spark plug,"In my BYD Atto 3, the engine stumbled slightly a couple of times on the motorway and then cleared up. I'd like to have each spark plug checked."
+jaxon.carter@fabrikam.net,ignition coil,The check engine light came on right as the engine developed a stumble during acceleration. I suspect an ignition coil.
+benjamin.clark@lexcorp.com,brake caliper,"The car pulls noticeably to the left when I brake firmly, and the front-left wheel feels much hotter than the others after a drive. Maybe a sticking brake caliper?"
+aaron_reyes@florrick.net,ignition coil,"After driving through heavy rain, the car started running very roughly and chugging at low revs. Possibly moisture in an ignition coil."
+sarah.roberts73@tyrell.com,fuel injector,"I'm hearing a loud ticking sound from the top of the engine that wasn't there before, and my MPG has dropped noticeably. Maybe a noisy fuel injector?"
+parker.it@initech.net,fuel pump,"The engine cranks normally but refuses to fire, and I can't hear the usual brief hum from the back seat when I turn the key. I think the fuel pump is dead."
+arivera@florrick.net,fuel injector,The engine idles roughly at the lights and there's a faint smell of unburnt fuel from the exhaust. I suspect a leaking fuel injector.
+sophia.phillips22@lexcorp.com,brake pads,"On my Skoda Octavia, stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected."
+jessica.cook@vandelay.com,clutch assembly,The pedal shudders when I pull away in traffic and there's a faint burning smell after hill starts. Definitely seems like the clutch assembly.
+isabella.support@litware.io,thermostat,"The heater blows cold whenever I'm cruising at steady speed, and fuel economy has dropped slightly. I suspect the thermostat isn't closing properly."
+ashley.baker@northwind.com,fuel injector,It runs on what feels like three cylinders for the first minute after a cold start before smoothing out. Looks like a sticky fuel injector.
+carter.baker83@blueyonder.com,brake master cylinder,I noticed a damp trail of fluid down the bulkhead just below the reservoir. I'm worried the brake master cylinder is leaking.
+owen_williams@blueyonder.com,catalytic converter,"It failed the emissions test at the last check with high readings, even though it runs smoothly. Might need a new catalytic converter."
+amanda.morales16@fourthcoffee.co,shock absorber,"On my Kia Sportage, under braking, the nose dips sharply and the steering feels less planted over potholes. I'd like the shock absorbers inspected."
+olivia.baker46@weyland.co.uk,brake pads,"In my BYD Atto 3, stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected."
+jphillips@aviato.co,clutch assembly,The pedal shudders when I pull away in traffic and there's a faint burning smell after hill starts. Definitely seems like the clutch assembly.
+sophia_scott@northwind.com,ignition coil,"The engine misfires badly under load, especially when overtaking or climbing a hill, and the amber engine light is flashing. I think an ignition coil has failed."
+luke_wilson@florrick.net,thermostat,"The heater blows cold whenever I'm cruising at steady speed, and fuel economy has dropped slightly. I suspect the thermostat isn't closing properly."
+cmorales@acmecorp.com,starter motor,"When I turn the key I just hear a single loud click from the engine bay and nothing turns over. The dash lights are bright, so I think it's the starter motor."
+lucas.white@kramerica.org,brake master cylinder,"When I hold my foot on the brake at traffic lights, the pedal slowly sinks toward the floor. I suspect the brake master cylinder is bypassing internally."
+alex.admin@piedpiper.io,water pump,"In my Honda Civic, I heard a rattling noise near the timing cover and spotted dried coolant crust below the pulley. Looks like the water pump is weeping."
+blake_evans@litware.io,radiator,"The temperature gauge crept up into the red while stuck in traffic, and there was a faint sweet smell coming from the radiator."
+cstewart@acmecorp.com,battery,"I noticed some white powdery corrosion around the terminals, and the stop-start system hasn't worked in weeks. The battery might need replacing."
+cthomas@peterman.net,ABS module,"Under gentle braking on dry tarmac at low speed, the pedal suddenly pulses and makes a buzzing noise. It seems like the ABS module is triggering falsely."
+mthomas@aviato.co,fuel injector,"On my Ford Focus, it runs on what feels like three cylinders for the first minute after a cold start before smoothing out. Looks like a sticky fuel injector."
+lucas.netops@globex.io,brake master cylinder,With my Kia Sportage: I noticed a damp trail of fluid down the bulkhead just below the reservoir. I'm worried the brake master cylinder is leaking.
+emily.jackson42@fourthcoffee.co,shock absorber,"My Toyota Corolla: the car bounces two or three times after going over a speed bump, and feels floaty on winding country roads. I suspect a worn shock absorber."
+parker_flores@cyberdyne.net,starter motor,"On my Mercedes A-Class, it takes three or four turns of the key before the engine finally cranks. The starter motor sounds sluggish and hesitant every morning."
+olivia.support@sabre.io,ABS module,"On my BYD Seal, the ABS light stays on permanently after startup, though normal braking still feels okay. I'd like the ABS module scanned for faults."
+morgan.edwards@vandelay.com,clutch assembly,It's become really difficult to get the Fiat 500 into first or reverse when stopped at the lights. It feels like the clutch assembly isn't disengaging properly.
+abrown@acmecorp.com,clutch assembly,The pedal shudders when I pull away in traffic and there's a faint burning smell after hill starts. Definitely seems like the clutch assembly.
+troberts@globex.io,fuel pump,The engine stalled twice at low speed and took ten minutes before it would restart. There's a loud whining coming from near the tank—probably the fuel pump.
+john.rivera@aperture.org,spark plug,"There's an occasional misfire when accelerating in a high gear, though it idles smoothly. Could be a fouled spark plug."
+jordan_moore@litware.io,alternator,"With my Ford Focus: after driving for twenty minutes, all the interior lights flicker and the voltage drops. It feels like an alternator issue."
+jwilson@lexcorp.com,ignition coil,"In my Kia Sportage, it shakes noticeably at idle and lacks power when pulling away from a roundabout. A garage previously mentioned the ignition coil pack might be getting weak."
+olivia.allen14@treyresearch.net,water pump,"The engine overheats within ten minutes of city driving, even though the radiator feels cool. I'm worried the water pump isn't circulating coolant."
+nathan_clark@umbrellacorp.org,brake master cylinder,"The brake pedal feels soft and spongy even after the system was bled, and there's no obvious leak at the wheels. Could it be the brake master cylinder?"
+jayden_rivera@aperture.org,ignition coil,The check engine light came on right as the engine developed a stumble during acceleration. I suspect an ignition coil.
+isaac.johnson95@globex.io,clutch assembly,"In my Peugeot 208, the pedal shudders when I pull away in traffic and there's a faint burning smell after hill starts. Definitely seems like the clutch assembly."
+ryan_hernandez@aperture.org,starter motor,"I have a complete no-start in the supermarket car park. The electrics work fine, but there's no cranking—just a whirring from the starter motor."
+noah.cruz@tyrell.com,thermostat,"On my Mercedes A-Class, the heater blows cold whenever I'm cruising at steady speed, and fuel economy has dropped slightly. I suspect the thermostat isn't closing properly."
+lauren.baker@initech.net,battery,"In my Audi A4, the engine cranks very slowly on cold mornings and the trip computer resets itself. It looks like the battery is on its way out."
+matthew.morgan@acmecorp.com,radiator,"The temperature gauge crept up into the red while stuck in traffic, and there was a faint sweet smell coming from the radiator."
+jroberts@treyresearch.net,catalytic converter,I'm hearing a metallic rattling sound from underneath the Volvo XC40 whenever I go over bumps or rev lightly at idle. I think the catalytic converter core is loose.
+olivia.rodriguez21@endframe.net,water pump,"The engine overheats within ten minutes of city driving, even though the radiator feels cool. I'm worried the water pump isn't circulating coolant."
+isaac.torres@contoso.org,fuel injector,"Under light throttle around 40 mph, the car surges and feels jerky, and the check engine light flashed briefly. Could be a clogged fuel injector."
+cameron.ortiz70@peterman.net,oxygen sensor,The exhaust smells a bit richer than usual at idle and the revs fluctuate slightly when warm. I suspect a lazy oxygen sensor.
+owen.martinez@vandelay.com,battery,"The interior lights barely come on when I unlock the doors in the morning, and it won't start without a booster pack. Definitely seems like a weak battery."
+liam.sanchez13@globex.io,brake caliper,"The car pulls noticeably to the left when I brake firmly, and the front-left wheel feels much hotter than the others after a drive. Maybe a sticking brake caliper?"
+isabella.voice@piedpiper.io,fuel injector,It runs on what feels like three cylinders for the first minute after a cold start before smoothing out. Looks like a sticky fuel injector.
+jordan.phillips37@endframe.net,AC compressor,With my Opel Astra: I pressed the AC button on a warm afternoon and only hot air came out of the vents. I can't hear the AC compressor clutch engaging.
+hgomez@soylent.com,shock absorber,"With my Skoda Octavia: under braking, the nose dips sharply and the steering feels less planted over potholes. I'd like the shock absorbers inspected."
+harper.morris@weyland.co.uk,fuel injector,My Toyota Corolla: the engine idles roughly at the lights and there's a faint smell of unburnt fuel from the exhaust. I suspect a leaking fuel injector.
+theodore.johnson@wayneenterprises.com,brake pads,Stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected.
+dylan.admin@prestige.com,alternator,"After driving for twenty minutes, all the interior lights flicker and the voltage drops. It feels like an alternator issue."
+mia.ops@fourthcoffee.co,thermostat,"My Mercedes A-Class: the heater blows cold whenever I'm cruising at steady speed, and fuel economy has dropped slightly. I suspect the thermostat isn't closing properly."
+rturner@cyberdyne.net,catalytic converter,"There's a noticeable rotten-egg smell coming from the exhaust after a brisk drive, and the engine feels slightly choked on the bypass. Possibly the catalytic converter."
+amanda_adams@dundermifflin.com,fuel injector,"I'm hearing a loud ticking sound from the top of the engine that wasn't there before, and my MPG has dropped noticeably. Maybe a noisy fuel injector?"
+christopher.moore14@sabre.io,oxygen sensor,"The engine warning light came on after a long motorway run, though the car still drives normally. It might be the downstream oxygen sensor."
+evelyn.voice@raviga.com,fuel pump,The engine stalled twice at low speed and took ten minutes before it would restart. There's a loud whining coming from near the tank—probably the fuel pump.
+ella.williams87@prestige.com,ABS module,My dashboard lit up with the ABS warning symbol and the speedometer briefly dropped to zero. Could be an issue with the ABS module.
+janderson@fabrikam.net,fuel injector,"Under light throttle around 40 mph, the car surges and feels jerky, and the check engine light flashed briefly. Could be a clogged fuel injector."
+josiah.peterson@fabrikam.net,thermostat,The temperature gauge takes ages to reach normal and the cabin heater only blows lukewarm air. I think the thermostat is stuck open.
+blake_king@peterman.net,thermostat,"My car overheated on a short hill climb, and the top radiator hose was boiling hot while the bottom hose stayed cold. Probably a faulty thermostat."
+epeterson@massivedynamic.com,AC compressor,"When I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+joshua_allen@pearsonspecter.com,battery,"On my Seat Leon, I noticed some white powdery corrosion around the terminals, and the stop-start system hasn't worked in weeks. The battery might need replacing."
+amanda.campbell@vandelay.com,brake pads,"There's a rough grinding sound from the front wheels under light braking, and lots of dark dust on the alloys. The brake pads probably need changing."
+josiah.it@tyrell.com,brake pads,"On my Honda Civic, stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected."
+quinn_carter@vandelay.com,clutch assembly,"On my Hyundai i30, the pedal shudders when I pull away in traffic and there's a faint burning smell after hill starts. Definitely seems like the clutch assembly."
+asher.davis39@initech.net,starter motor,There's a brief grinding sound right as the engine catches on a cold start. I'm worried the starter motor gear is sticking.
+hayden.hill75@woodgrove.org,catalytic converter,"In my Renault Megane, the car feels down on power above 3,000 RPM and the emissions warning light is illuminated. I'm worried the catalytic converter is partially blocked."
+jphillips@wayneenterprises.com,brake pads,"On my Peugeot 208, I get a single chirp when braking at the end of my street after a wet night, and the front brake pads look very thin through the wheel spokes."
+rhill@acmecorp.com,alternator,"After driving for twenty minutes, all the interior lights flicker and the voltage drops. It feels like an alternator issue."
+gphillips@acmecorp.com,oxygen sensor,My fuel economy has dropped significantly over the last few weeks and the check engine light is on solid. A code reader hinted at the oxygen sensor.
+ava.voice@sterlingcooper.com,AC compressor,"There's a loud rattling whine from the engine bay whenever the air conditioning is switched on, and it stops as soon as I turn AC off. Sounds like the AC compressor."
+anthony.collins17@aperture.org,brake caliper,My BMW 3 Series: there's a slight dampness of brake fluid around the rear wheel arch and the pedal feels a bit spongy. Could the brake caliper seal be leaking?
+hbailey@fabrikam.net,ignition coil,"On my Volkswagen Golf, it shakes noticeably at idle and lacks power when pulling away from a roundabout. A garage previously mentioned the ignition coil pack might be getting weak."
+liam.morales88@northwind.com,fuel pump,"In my BMW 3 Series, the engine stalled twice at low speed and took ten minutes before it would restart. There's a loud whining coming from near the tank—probably the fuel pump."
+caleb_nelson@oscorp.net,ABS module,With my Renault Clio: the ABS and traction control warning lights both came on after a wet drive and haven't turned off since. I think the ABS module needs checking.
+jayden.telecom@contoso.org,water pump,There's a steady chirp from the belt area and a tiny trickle of coolant underneath the engine. A friend mentioned it might be the water pump.
+logan.anderson86@tailspintoys.com,battery,"My Toyota Corolla: the interior lights barely come on when I unlock the doors in the morning, and it won't start without a booster pack. Definitely seems like a weak battery."
+ethan.admin@contoso.org,fuel injector,With my Seat Leon: the engine idles roughly at the lights and there's a faint smell of unburnt fuel from the exhaust. I suspect a leaking fuel injector.
+lauren.helpdesk@massivedynamic.com,fuel pump,"My Ford Focus: it struggles to start when the tank is below a quarter full, and sputters slightly going uphill. Feels like a fuel pump problem."
+jordan.martinez@umbrellacorp.org,spark plug,The engine stumbled slightly a couple of times on the motorway and then cleared up. I'd like to have each spark plug checked.
+morgan.netops@vandelay.com,oxygen sensor,The exhaust smells a bit richer than usual at idle and the revs fluctuate slightly when warm. I suspect a lazy oxygen sensor.
+chris_walker@lexcorp.com,fuel pump,"It struggles to start when the tank is below a quarter full, and sputters slightly going uphill. Feels like a fuel pump problem."
+blake_rogers@umbrellacorp.org,fuel injector,My Renault Megane: it runs on what feels like three cylinders for the first minute after a cold start before smoothing out. Looks like a sticky fuel injector.
+ryan.netops@vandelay.com,catalytic converter,"It failed the emissions test at the last check with high readings, even though it runs smoothly. Might need a new catalytic converter."
+theodore.lewis34@weyland.co.uk,brake master cylinder,"When I hold my foot on the brake at traffic lights, the pedal slowly sinks toward the floor. I suspect the brake master cylinder is bypassing internally."
+michael.wright51@endframe.net,AC compressor,The vents blow cool for a few minutes and then turn warm again in slow traffic. Maybe the AC compressor is cycling too often or failing.
+chris.netops@initech.net,shock absorber,"With my BYD Atto 3: the car bounces two or three times after going over a speed bump, and feels floaty on winding country roads. I suspect a worn shock absorber."
+evelyn_ortiz@peterman.net,starter motor,"With my Renault Clio: when I turn the key I just hear a single loud click from the engine bay and nothing turns over. The dash lights are bright, so I think it's the starter motor."
+jamie.netops@aviato.co,brake caliper,"I hear a steady squeal from the rear wheel even when I'm not pressing the pedal, and the fuel economy has dropped. I think a brake caliper is binding."
+tflores@initech.net,radiator,"The temperature gauge crept up into the red while stuck in traffic, and there was a faint sweet smell coming from the radiator."
+leo.young35@fourthcoffee.co,catalytic converter,I'm hearing a metallic rattling sound from underneath the car whenever I go over bumps or rev lightly at idle. I think the catalytic converter core is loose.
+jayden.admin@initech.net,cooling fan,"While waiting in a drive-thru, the overheat warning chimed and the cooling fan wasn't spinning at all."
+morgan_campbell@initech.net,spark plug,"There's an occasional misfire when accelerating in a high gear, though it idles smoothly. Could be a fouled spark plug."
+matthew.ops@adventureworks.io,radiator,Steam started coming from behind the front grille on the bypass. I pulled over straight away and saw coolant dripping from the radiator.
+hannah.morgan28@treyresearch.net,thermostat,With my BYD Seal: the temperature gauge takes ages to reach normal and the cabin heater only blows lukewarm air. I think the thermostat is stuck open.
+jayden.campbell@sabre.io,thermostat,"In my Renault Clio, the temperature gauge takes ages to reach normal and the cabin heater only blows lukewarm air. I think the thermostat is stuck open."
+owen.netops@dundermifflin.com,ABS module,"On my BYD Atto 3, the ABS and traction control warning lights both came on after a wet drive and haven't turned off since. I think the ABS module needs checking."
+lucas.carter@peterman.net,cooling fan,There's a loud humming vibration from the front grille whenever the AC is on or the car sits at lights. It sounds like the cooling fan is unbalanced.
+daniel_roberts@raviga.com,fuel injector,It runs on what feels like three cylinders for the first minute after a cold start before smoothing out. Looks like a sticky fuel injector.
+david.reyes62@sterlingcooper.com,cooling fan,"In my Toyota Corolla, the temperature climbs as soon as I hit stop-start traffic, even though it stays completely normal on the open road. I can't hear the cooling fan kicking in."
+sophia_perez@contoso.org,brake master cylinder,"My BYD Seal: when I hold my foot on the brake at traffic lights, the pedal slowly sinks toward the floor. I suspect the brake master cylinder is bypassing internally."
+lucas.netops@tyrell.com,fuel injector,It runs on what feels like three cylinders for the first minute after a cold start before smoothing out. Looks like a sticky fuel injector.
+drew_roberts@raviga.com,water pump,With my Kia Sportage: coolant is leaking slowly from the side of the engine block right after I switch off. Could the water pump seal be gone?
+scarlett.morales@sabre.io,shock absorber,I noticed an oily stain running down the body of the rear strut while checking my tyre pressures. Looks like the shock absorber is leaking.
+christopher.gomez27@lockhartgardner.org,thermostat,"The heater blows cold whenever I'm cruising at steady speed, and fuel economy has dropped slightly. I suspect the thermostat isn't closing properly."
+liam.gomez6@northwind.com,fuel injector,"I'm hearing a loud ticking sound from the top of the engine that wasn't there before, and my MPG has dropped noticeably. Maybe a noisy fuel injector?"
+jamie_rodriguez@endframe.net,starter motor,There's a brief grinding sound right as the engine catches on a cold start. I'm worried the starter motor gear is sticking.
+apeterson@vandelay.com,shock absorber,There's a dull clunking noise from the front corner over rough tarmac and the tyre edge is wearing unevenly. Could be a bad shock absorber.
+mperez@wayneenterprises.com,fuel injector,"Under light throttle around 40 mph, the Kia Sportage surges and feels jerky, and the check engine light flashed briefly. Could be a clogged fuel injector."
+mason.edwards@woodgrove.org,starter motor,It takes three or four turns of the key before the engine finally cranks. The starter motor sounds sluggish and hesitant every morning.
+asher_phillips@soylent.com,thermostat,"My Toyota Corolla: the heater blows cold whenever I'm cruising at steady speed, and fuel economy has dropped slightly. I suspect the thermostat isn't closing properly."
+mevans@starkindustries.co,ABS module,My dashboard lit up with the ABS warning symbol and the speedometer briefly dropped to zero. Could be an issue with the ABS module.
+isabella.garcia91@oscorp.net,brake caliper,"After releasing the handbrake, one rear wheel drags for a moment before letting go with a clunk. Sounds like a seized brake caliper."
+isabella.support@pearsonspecter.com,ABS module,"The ABS light stays on permanently after startup, though normal braking still feels okay. I'd like the ABS module scanned for faults."
+jessica_rogers@lexcorp.com,radiator,Steam started coming from behind the front grille on the bypass. I pulled over straight away and saw coolant dripping from the radiator.
+william.voice@initech.net,radiator,"The temperature gauge crept up into the red while stuck in traffic, and there was a faint sweet smell coming from the radiator."
+scarlett.gutierrez85@weyland.co.uk,brake caliper,"The car pulls noticeably to the left when I brake firmly, and the front-left wheel feels much hotter than the others after a drive. Maybe a sticking brake caliper?"
+lincoln.anderson@sabre.io,thermostat,"On my Hyundai i30, on the motorway the engine warms up fine, then suddenly spikes toward hot before dropping back down. It seems like the thermostat is sticking."
+alex_baker@aperture.org,oxygen sensor,My fuel economy has dropped significantly over the last few weeks and the check engine light is on solid. A code reader hinted at the oxygen sensor.
+smitchell@raviga.com,clutch assembly,The biting point is right at the very top of the pedal travel and the pedal feels unusually heavy. Time to look at the clutch assembly.
+isaac_roberts@blackmesa.io,ABS module,"Under gentle braking on dry tarmac at low speed, the pedal suddenly pulses and makes a buzzing noise. It seems like the ABS module is triggering falsely."
+abigail.support@woodgrove.org,brake pads,I'm getting a high-pitched metallic screech every time I slow down for a junction. I think the brake pads are worn down to the indicators.
+ella_diaz@florrick.net,fuel pump,"Under hard acceleration on the slip road, the Opel Astra hesitates and loses power as if it's starved of fuel. Maybe the fuel pump is weakening."
+hayden.ramirez60@initech.net,ignition coil,"After driving through heavy rain, the car started running very roughly and chugging at low revs. Possibly moisture in an ignition coil."
+mason_clark@aviato.co,fuel pump,"Under hard acceleration on the slip road, the car hesitates and loses power as if it's starved of fuel. Maybe the fuel pump is weakening."
+drew_king@northwind.com,shock absorber,There's a dull clunking noise from the front corner over rough tarmac and the tyre edge is wearing unevenly. Could be a bad shock absorber.
+elijah.hall@starkindustries.co,water pump,"My Renault Clio: the engine overheats within ten minutes of city driving, even though the radiator feels cool. I'm worried the water pump isn't circulating coolant."
+jamie.nguyen@blackmesa.io,oxygen sensor,"The engine warning light came on after a long motorway run, though the Toyota Corolla still drives normally. It might be the downstream oxygen sensor."
+aria.clark3@vandelay.com,shock absorber,I noticed an oily stain running down the body of the rear strut while checking my tyre pressures. Looks like the shock absorber is leaking.
+ethan.smith74@aperture.org,oxygen sensor,My fuel economy has dropped significantly over the last few weeks and the check engine light is on solid. A code reader hinted at the oxygen sensor.
+ryan.turner@lexcorp.com,alternator,My lights went faint on the dual carriageway and the radio cut out before the engine stalled. I think the alternator has failed.
+drew_clark@soylent.com,ignition coil,My Renault Megane: the check engine light came on right as the engine developed a stumble during acceleration. I suspect an ignition coil.
+ryan.roberts@wayneenterprises.com,battery,"With my Fiat 500: I noticed some white powdery corrosion around the terminals, and the stop-start system hasn't worked in weeks. The battery might need replacing."
+vnelson@aviato.co,ignition coil,It shakes noticeably at idle and lacks power when pulling away from a roundabout. A garage previously mentioned the ignition coil pack might be getting weak.
+rachel_reyes@kramerica.org,water pump,"On my Renault Clio, the engine overheats within ten minutes of city driving, even though the radiator feels cool. I'm worried the water pump isn't circulating coolant."
+ryan_mitchell@treyresearch.net,ABS module,With my Skoda Octavia: the ABS and traction control warning lights both came on after a wet drive and haven't turned off since. I think the ABS module needs checking.
+emma.telecom@adventureworks.io,AC compressor,I pressed the AC button on a warm afternoon and only hot air came out of the vents. I can't hear the AC compressor clutch engaging.
+william_mitchell@endframe.net,AC compressor,I pressed the AC button on a warm afternoon and only hot air came out of the vents. I can't hear the AC compressor clutch engaging.
+rsmith@oscorp.net,fuel injector,"Under light throttle around 40 mph, the car surges and feels jerky, and the check engine light flashed briefly. Could be a clogged fuel injector."
+david.nelson@aviato.co,fuel injector,"I'm hearing a loud ticking sound from the top of the engine that wasn't there before, and my MPG has dropped noticeably. Maybe a noisy fuel injector?"
+benjamin.stewart@fabrikam.net,clutch assembly,With my Mazda 3: the pedal shudders when I pull away in traffic and there's a faint burning smell after hill starts. Definitely seems like the clutch assembly.
+cking@lexcorp.com,alternator,My lights went faint on the dual carriageway and the radio cut out before the engine stalled. I think the alternator has failed.
+john_hall@vandelay.com,alternator,"After driving for twenty minutes, all the interior lights flicker and the voltage drops. It feels like an alternator issue."
+christopher_taylor@fabrikam.net,brake master cylinder,"With my Kia Sportage: the brake pedal feels soft and spongy even after the system was bled, and there's no obvious leak at the wheels. Could it be the brake master cylinder?"
+jayden.smith@tailspintoys.com,cooling fan,"As soon as I start the engine from cold, the cooling fan runs loudly at full speed and doesn't shut off until I turn the ignition off."
+amanda.helpdesk@raviga.com,AC compressor,"When I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+liam.admin@sabre.io,clutch assembly,"When I accelerate hard in third or fourth gear, the engine revs jump up without the car picking up speed. I think the clutch assembly is slipping."
+emily.bailey20@peterman.net,ABS module,The ABS and traction control warning lights both came on after a wet drive and haven't turned off since. I think the ABS module needs checking.
+megan.admin@aperture.org,oxygen sensor,"In my Kia Sportage, my fuel economy has dropped significantly over the last few weeks and the check engine light is on solid. A code reader hinted at the oxygen sensor."
+noah.support@piedpiper.io,radiator,Steam started coming from behind the front grille on the bypass. I pulled over straight away and saw coolant dripping from the radiator.
+sebastian_adams@hooli.xyz,thermostat,"My car overheated on a short hill climb, and the top radiator hose was boiling hot while the bottom hose stayed cold. Probably a faulty thermostat."
+dylan.telecom@sterlingcooper.com,brake pads,"There's a rough grinding sound from the front wheels under light braking, and lots of dark dust on the alloys. The brake pads probably need changing."
+harper.ops@fourthcoffee.co,brake pads,"There's a rough grinding sound from the front wheels under light braking, and lots of dark dust on the alloys. The brake pads probably need changing."
+emily_morales@endframe.net,alternator,"My Ford Focus: after driving for twenty minutes, all the interior lights flicker and the voltage drops. It feels like an alternator issue."
+mia_lopez@tyrell.com,radiator,"I noticed a small puddle of coloured fluid under the front bumper after parking. Looking under the bonnet, the radiator looks damp along the bottom seam."
+lmartin@prestige.com,brake master cylinder,I noticed a damp trail of fluid down the bulkhead just below the reservoir. I'm worried the brake master cylinder is leaking.
+william.diaz7@tailspintoys.com,thermostat,The temperature gauge takes ages to reach normal and the cabin heater only blows lukewarm air. I think the thermostat is stuck open.
+jessica.morales94@aviato.co,brake caliper,"After releasing the handbrake, one rear wheel drags for a moment before letting go with a clunk. Sounds like a seized brake caliper."
+sebastian.martinez89@massivedynamic.com,thermostat,The temperature gauge takes ages to reach normal and the cabin heater only blows lukewarm air. I think the thermostat is stuck open.
+isaac_reyes@kramerica.org,water pump,"With my Seat Leon: the engine overheats within ten minutes of city driving, even though the radiator feels cool. I'm worried the water pump isn't circulating coolant."
+ashley_collins@treyresearch.net,brake caliper,"I hear a steady squeal from the rear wheel even when I'm not pressing the pedal, and the fuel economy has dropped. I think a brake caliper is binding."
+gabriel.phillips@raviga.com,battery,"My Ford Focus: I noticed some white powdery corrosion around the terminals, and the stop-start system hasn't worked in weeks. The battery might need replacing."
+liam_king@litware.io,radiator,Steam started coming from behind the front grille on the bypass. I pulled over straight away and saw coolant dripping from the radiator.
+jwright@prestige.com,water pump,I heard a rattling noise near the timing cover and spotted dried coolant crust below the pulley. Looks like the water pump is weeping.
+cameron.garcia36@globex.io,brake caliper,"After releasing the handbrake, one rear wheel drags for a moment before letting go with a clunk. Sounds like a seized brake caliper."
+sophia_torres@dundermifflin.com,cooling fan,"My Peugeot 208: the temperature climbs as soon as I hit stop-start traffic, even though it stays completely normal on the open road. I can't hear the cooling fan kicking in."
+olivia.peterson97@pearsonspecter.com,radiator,"On my Volvo XC40, I noticed a small puddle of coloured fluid under the front bumper after parking. Looking under the bonnet, the radiator looks damp along the bottom seam."
+thomas.morgan@adventureworks.io,ignition coil,It shakes noticeably at idle and lacks power when pulling away from a roundabout. A garage previously mentioned the ignition coil pack might be getting weak.
+luke.ops@weyland.co.uk,brake caliper,"My Renault Megane: I hear a steady squeal from the rear wheel even when I'm not pressing the pedal, and the fuel economy has dropped. I think a brake caliper is binding."
+megan.netops@initech.net,shock absorber,With my Renault Clio: there's a dull clunking noise from the front corner over rough tarmac and the tyre edge is wearing unevenly. Could be a bad shock absorber.
+lincoln.smith@prestige.com,spark plug,With my BMW 3 Series: cold starts take much longer than usual and the engine hiccups at low RPM. It's probably overdue a new set of spark plugs.
+sbrown@cyberdyne.net,thermostat,"On the motorway the engine warms up fine, then suddenly spikes toward hot before dropping back down. It seems like the thermostat is sticking."
+joshua_parker@weyland.co.uk,radiator,Steam started coming from behind the front grille on the bypass. I pulled over straight away and saw coolant dripping from the radiator.
+obailey@sterlingcooper.com,cooling fan,"While waiting in a drive-thru, the overheat warning chimed and the cooling fan wasn't spinning at all."
+riley.ops@lockhartgardner.org,battery,"My Renault Megane: the interior lights barely come on when I unlock the doors in the morning, and it won't start without a booster pack. Definitely seems like a weak battery."
+nathan.miller59@oscorp.net,oxygen sensor,My fuel economy has dropped significantly over the last few weeks and the check engine light is on solid. A code reader hinted at the oxygen sensor.
+thomas.nguyen84@aperture.org,alternator,"On my Toyota Corolla, after driving for twenty minutes, all the interior lights flicker and the voltage drops. It feels like an alternator issue."
+matthew_evans@aperture.org,fuel injector,The engine idles roughly at the lights and there's a faint smell of unburnt fuel from the exhaust. I suspect a leaking fuel injector.
+david_collins@dundermifflin.com,brake pads,"In my Volkswagen Golf, I'm getting a high-pitched metallic screech every time I slow down for a junction. I think the brake pads are worn down to the indicators."
+chris.ops@oscorp.net,shock absorber,"My Volvo XC40: under braking, the nose dips sharply and the steering feels less planted over potholes. I'd like the shock absorbers inspected."
+liam_collins@cyberdyne.net,cooling fan,"In my Fiat 500, as soon as I start the engine from cold, the cooling fan runs loudly at full speed and doesn't shut off until I turn the ignition off."
+david.admin@acmecorp.com,ignition coil,"After driving through heavy rain, the car started running very roughly and chugging at low revs. Possibly moisture in an ignition coil."
+ashley.young44@endframe.net,water pump,"In my Ford Focus, there's a steady chirp from the belt area and a tiny trickle of coolant underneath the engine. A friend mentioned it might be the water pump."
+casey.netops@dundermifflin.com,water pump,"In my Audi A4, there's a steady chirp from the belt area and a tiny trickle of coolant underneath the engine. A friend mentioned it might be the water pump."
+jamie_thompson@blueyonder.com,catalytic converter,I'm hearing a metallic rattling sound from underneath the car whenever I go over bumps or rev lightly at idle. I think the catalytic converter core is loose.
+jsanchez@lockhartgardner.org,AC compressor,"My Mazda 3: when I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+michael.robinson@globex.io,starter motor,"With my Peugeot 208: when I turn the key I just hear a single loud click from the engine bay and nothing turns over. The dash lights are bright, so I think it's the starter motor."
+jaxon.thompson@endframe.net,oxygen sensor,My Volkswagen Golf: the exhaust smells a bit richer than usual at idle and the revs fluctuate slightly when warm. I suspect a lazy oxygen sensor.
+jessica.hernandez@endframe.net,starter motor,"In my Mazda 3, I have a complete no-start in the supermarket car park. The electrics work fine, but there's no cranking—just a whirring from the starter motor."
+ashley_harris@fourthcoffee.co,spark plug,The engine stumbled slightly a couple of times on the motorway and then cleared up. I'd like to have each spark plug checked.
+luke.admin@contoso.org,fuel pump,The engine stalled twice at low speed and took ten minutes before it would restart. There's a loud whining coming from near the tank—probably the fuel pump.
+emma.gonzalez40@treyresearch.net,alternator,"The battery warning light keeps flickering on the dash while driving, and the headlights dim noticeably at idle. I suspect the alternator isn't charging properly."
+elijah.garcia89@raviga.com,catalytic converter,"There's a noticeable rotten-egg smell coming from the exhaust after a brisk drive, and the engine feels slightly choked on the bypass. Possibly the catalytic converter."
+randerson@peterman.net,brake master cylinder,"The brake pedal feels soft and spongy even after the system was bled, and there's no obvious leak at the wheels. Could it be the brake master cylinder?"
+william.hill@blackmesa.io,starter motor,With my Mercedes A-Class: it takes three or four turns of the key before the engine finally cranks. The starter motor sounds sluggish and hesitant every morning.
+james.taylor@lexcorp.com,brake master cylinder,I noticed a damp trail of fluid down the bulkhead just below the reservoir. I'm worried the brake master cylinder is leaking.
+henry_clark@woodgrove.org,clutch assembly,"On my BYD Seal, the biting point is right at the very top of the pedal travel and the pedal feels unusually heavy. Time to look at the clutch assembly."
+hayden_green@soylent.com,shock absorber,"The car bounces two or three times after going over a speed bump, and feels floaty on winding country roads. I suspect a worn shock absorber."
+mnguyen@lockhartgardner.org,radiator,My coolant level drops every couple of weeks and I can see a small damp patch on the fins of the radiator.
+amanda.voice@dundermifflin.com,fuel pump,"The engine cranks normally but refuses to fire, and I can't hear the usual brief hum from the back seat when I turn the key. I think the fuel pump is dead."
+nathan.helpdesk@peterman.net,water pump,"On my Peugeot 208, there's a steady chirp from the belt area and a tiny trickle of coolant underneath the engine. A friend mentioned it might be the water pump."
+james.morales2@acmecorp.com,brake master cylinder,"The brake pedal feels soft and spongy even after the system was bled, and there's no obvious leak at the wheels. Could it be the brake master cylinder?"
+cjackson@acmecorp.com,brake caliper,There's a slight dampness of brake fluid around the rear wheel arch and the pedal feels a bit spongy. Could the brake caliper seal be leaking?
+sebastian.morgan@tyrell.com,spark plug,The engine stumbled slightly a couple of times on the motorway and then cleared up. I'd like to have each spark plug checked.
+morgan_peterson@weyland.co.uk,battery,The engine cranks very slowly on cold mornings and the trip computer resets itself. It looks like the battery is on its way out.
+sophia.cooper@sabre.io,AC compressor,"There's a loud rattling whine from the engine bay whenever the air conditioning is switched on, and it stops as soon as I turn AC off. Sounds like the AC compressor."
+isabella.campbell@tyrell.com,brake pads,My Fiat 500: stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected.
+noah_cruz@wayneenterprises.com,brake pads,"My Honda Civic: I get a single chirp when braking at the end of my street after a wet night, and the front brake pads look very thin through the wheel spokes."
+cameron.perez27@wayneenterprises.com,thermostat,"On the motorway the engine warms up fine, then suddenly spikes toward hot before dropping back down. It seems like the thermostat is sticking."
+hsmith@fourthcoffee.co,catalytic converter,I'm hearing a metallic rattling sound from underneath the Hyundai i30 whenever I go over bumps or rev lightly at idle. I think the catalytic converter core is loose.
+elijah.mitchell65@fourthcoffee.co,fuel injector,It runs on what feels like three cylinders for the first minute after a cold start before smoothing out. Looks like a sticky fuel injector.
+leo.telecom@blueyonder.com,AC compressor,The vents blow cool for a few minutes and then turn warm again in slow traffic. Maybe the AC compressor is cycling too often or failing.
+asher_stewart@raviga.com,ABS module,"In my Toyota Corolla, the ABS light stays on permanently after startup, though normal braking still feels okay. I'd like the ABS module scanned for faults."
+gabriel.taylor36@peterman.net,alternator,"In my Nissan Qashqai, the battery warning light keeps flickering on the dash while driving, and the headlights dim noticeably at idle. I suspect the alternator isn't charging properly."
+aaron.jones@fourthcoffee.co,starter motor,There's a brief grinding sound right as the engine catches on a cold start. I'm worried the starter motor gear is sticking.
+lauren_allen@initech.net,ignition coil,"After driving through heavy rain, the Volvo XC40 started running very roughly and chugging at low revs. Possibly moisture in an ignition coil."
+drew.support@dundermifflin.com,clutch assembly,"In my Toyota Corolla, the pedal shudders when I pull away in traffic and there's a faint burning smell after hill starts. Definitely seems like the clutch assembly."
+ella.parker35@weyland.co.uk,AC compressor,"On my Audi A4, there's a loud rattling whine from the engine bay whenever the air conditioning is switched on, and it stops as soon as I turn AC off. Sounds like the AC compressor."
+isabella.helpdesk@weyland.co.uk,starter motor,It takes three or four turns of the key before the engine finally cranks. The starter motor sounds sluggish and hesitant every morning.
+canderson@wayneenterprises.com,brake master cylinder,"Braking feels inconsistent—sometimes firm, sometimes dropping low before catching. It feels like a failing brake master cylinder."
+hbailey@dundermifflin.com,battery,"If I leave the car parked for more than two days, the battery goes completely flat and needs a jump start."
+olivia.gonzalez64@contoso.org,clutch assembly,The pedal shudders when I pull away in traffic and there's a faint burning smell after hill starts. Definitely seems like the clutch assembly.
+owen_scott@litware.io,clutch assembly,The biting point is right at the very top of the pedal travel and the pedal feels unusually heavy. Time to look at the clutch assembly.
+drew.gonzalez2@vandelay.com,brake pads,With my Mercedes A-Class: I'm getting a high-pitched metallic screech every time I slow down for a junction. I think the brake pads are worn down to the indicators.
+logan_diaz@initech.net,cooling fan,"With my Fiat 500: while waiting in a drive-thru, the overheat warning chimed and the cooling fan wasn't spinning at all."
+grace.stewart2@vandelay.com,alternator,"On my Renault Megane, there's a faint whining noise from the front of the engine that rises with RPM, and my battery keeps going flat overnight. Could it be the alternator?"
+rstewart@dundermifflin.com,ignition coil,"After driving through heavy rain, the Audi A4 started running very roughly and chugging at low revs. Possibly moisture in an ignition coil."
+aaron_rodriguez@tyrell.com,brake pads,"With my Audi A4: I get a single chirp when braking at the end of my street after a wet night, and the front brake pads look very thin through the wheel spokes."
+aperez@hooli.xyz,oxygen sensor,My fuel economy has dropped significantly over the last few weeks and the check engine light is on solid. A code reader hinted at the oxygen sensor.
+isabella.miller@treyresearch.net,catalytic converter,"There's a noticeable rotten-egg smell coming from the exhaust after a brisk drive, and the engine feels slightly choked on the bypass. Possibly the catalytic converter."
+andrew_flores@florrick.net,radiator,"I noticed a small puddle of coloured fluid under the front bumper after parking. Looking under the bonnet, the radiator looks damp along the bottom seam."
+evelyn_king@massivedynamic.com,brake caliper,"In my Kia Sportage, there's a slight dampness of brake fluid around the rear wheel arch and the pedal feels a bit spongy. Could the brake caliper seal be leaking?"
+carter.garcia47@adventureworks.io,cooling fan,"With my Audi A4: while waiting in a drive-thru, the overheat warning chimed and the cooling fan wasn't spinning at all."
+jlopez@fourthcoffee.co,radiator,My coolant level drops every couple of weeks and I can see a small damp patch on the fins of the radiator.
+rmiller@starkindustries.co,spark plug,"In my Volvo XC40, the car feels sluggish off the line and fuel consumption has crept up over the past month. I think the spark plugs are worn out."
+rachel.admin@soylent.com,water pump,There's a steady chirp from the belt area and a tiny trickle of coolant underneath the engine. A friend mentioned it might be the water pump.
+lgreen@fourthcoffee.co,alternator,My lights went faint on the dual carriageway and the radio cut out before the engine stalled. I think the alternator has failed.
+rgonzalez@treyresearch.net,battery,"I noticed some white powdery corrosion around the terminals, and the stop-start system hasn't worked in weeks. The battery might need replacing."
+ryan.brown89@acmecorp.com,starter motor,"In my BMW 3 Series, when I turn the key I just hear a single loud click from the engine bay and nothing turns over. The dash lights are bright, so I think it's the starter motor."
+abigail.telecom@weyland.co.uk,brake caliper,There's a slight dampness of brake fluid around the rear wheel arch and the pedal feels a bit spongy. Could the brake caliper seal be leaking?
+alex.flores@sterlingcooper.com,clutch assembly,With my Volkswagen Golf: the pedal shudders when I pull away in traffic and there's a faint burning smell after hill starts. Definitely seems like the clutch assembly.
+dylan.williams18@aperture.org,brake caliper,"My BYD Seal: I hear a steady squeal from the rear wheel even when I'm not pressing the pedal, and the fuel economy has dropped. I think a brake caliper is binding."
+noah.voice@wayneenterprises.com,clutch assembly,The pedal shudders when I pull away in traffic and there's a faint burning smell after hill starts. Definitely seems like the clutch assembly.
+smurphy@umbrellacorp.org,battery,"If I leave the car parked for more than two days, the battery goes completely flat and needs a jump start."
+chloe.netops@wayneenterprises.com,brake pads,"I get a single chirp when braking at the end of my street after a wet night, and the front brake pads look very thin through the wheel spokes."
+owen_green@oscorp.net,alternator,"My BMW 3 Series: the battery warning light keeps flickering on the dash while driving, and the headlights dim noticeably at idle. I suspect the alternator isn't charging properly."
+scarlett.stewart22@endframe.net,battery,The engine cranks very slowly on cold mornings and the trip computer resets itself. It looks like the battery is on its way out.
+leo_jones@fabrikam.net,thermostat,The temperature gauge takes ages to reach normal and the cabin heater only blows lukewarm air. I think the thermostat is stuck open.
+hayden.garcia@endframe.net,starter motor,"On my Honda Civic, there's a brief grinding sound right as the engine catches on a cold start. I'm worried the starter motor gear is sticking."
+luke.netops@northwind.com,spark plug,Cold starts take much longer than usual and the engine hiccups at low RPM. It's probably overdue a new set of spark plugs.
+lucas_morales@piedpiper.io,spark plug,The engine stumbled slightly a couple of times on the motorway and then cleared up. I'd like to have each spark plug checked.
+ella.martinez21@hooli.xyz,alternator,"After driving for twenty minutes, all the interior lights flicker and the voltage drops. It feels like an alternator issue."
+harper.lee46@massivedynamic.com,cooling fan,"The temperature climbs as soon as I hit stop-start traffic, even though it stays completely normal on the open road. I can't hear the cooling fan kicking in."
+ccruz@umbrellacorp.org,brake master cylinder,"The brake pedal feels soft and spongy even after the system was bled, and there's no obvious leak at the wheels. Could it be the brake master cylinder?"
+aortiz@aviato.co,ABS module,"In my BMW 3 Series, under gentle braking on dry tarmac at low speed, the pedal suddenly pulses and makes a buzzing noise. It seems like the ABS module is triggering falsely."
+sebastian.robinson18@kramerica.org,fuel injector,"I'm hearing a loud ticking sound from the top of the engine that wasn't there before, and my MPG has dropped noticeably. Maybe a noisy fuel injector?"
+gcooper@woodgrove.org,starter motor,"On my Toyota Corolla, when I turn the key I just hear a single loud click from the engine bay and nothing turns over. The dash lights are bright, so I think it's the starter motor."
+joseph_jackson@tailspintoys.com,clutch assembly,"When I accelerate hard in third or fourth gear, the engine revs jump up without the car picking up speed. I think the clutch assembly is slipping."
+theodore.admin@tailspintoys.com,ignition coil,It shakes noticeably at idle and lacks power when pulling away from a roundabout. A garage previously mentioned the ignition coil pack might be getting weak.
+sebastian.collins88@dundermifflin.com,fuel injector,The engine idles roughly at the lights and there's a faint smell of unburnt fuel from the exhaust. I suspect a leaking fuel injector.
+morgan.white@soylent.com,brake caliper,"The car pulls noticeably to the left when I brake firmly, and the front-left wheel feels much hotter than the others after a drive. Maybe a sticking brake caliper?"
+casey.netops@aperture.org,fuel injector,My Honda Civic: the engine idles roughly at the lights and there's a faint smell of unburnt fuel from the exhaust. I suspect a leaking fuel injector.
+ethomas@kramerica.org,brake pads,Stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected.
+emily.telecom@fabrikam.net,clutch assembly,It's become really difficult to get the car into first or reverse when stopped at the lights. It feels like the clutch assembly isn't disengaging properly.
+jmurphy@treyresearch.net,ignition coil,The check engine light came on right as the engine developed a stumble during acceleration. I suspect an ignition coil.
+logan_johnson@cyberdyne.net,AC compressor,"In my Kia Sportage, when I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+christopher.flores@treyresearch.net,alternator,"There's a faint whining noise from the front of the engine that rises with RPM, and my battery keeps going flat overnight. Could it be the alternator?"
+blake.gomez37@prestige.com,radiator,Steam started coming from behind the front grille on the bypass. I pulled over straight away and saw coolant dripping from the radiator.
+hayden_wilson@treyresearch.net,shock absorber,"The car bounces two or three times after going over a speed bump, and feels floaty on winding country roads. I suspect a worn shock absorber."
+esmith@fabrikam.net,cooling fan,"The temperature climbs as soon as I hit stop-start traffic, even though it stays completely normal on the open road. I can't hear the cooling fan kicking in."
+victoria.gutierrez35@peterman.net,radiator,My Toyota Corolla: steam started coming from behind the front grille on the bypass. I pulled over straight away and saw coolant dripping from the radiator.
+cflores@massivedynamic.com,brake pads,I'm getting a high-pitched metallic screech every time I slow down for a junction. I think the brake pads are worn down to the indicators.
+alex.lee21@cyberdyne.net,brake caliper,"After releasing the handbrake, one rear wheel drags for a moment before letting go with a clunk. Sounds like a seized brake caliper."
+sophia.it@starkindustries.co,shock absorber,"The car bounces two or three times after going over a speed bump, and feels floaty on winding country roads. I suspect a worn shock absorber."
+david.baker11@aviato.co,oxygen sensor,"In my BYD Seal, the exhaust smells a bit richer than usual at idle and the revs fluctuate slightly when warm. I suspect a lazy oxygen sensor."
+cmorris@vandelay.com,cooling fan,"While waiting in a drive-thru, the overheat warning chimed and the cooling fan wasn't spinning at all."
+noah.smith29@northwind.com,ignition coil,The check engine light came on right as the engine developed a stumble during acceleration. I suspect an ignition coil.
+rjones@kramerica.org,cooling fan,"While waiting in a drive-thru, the overheat warning chimed and the cooling fan wasn't spinning at all."
+thomas_davis@hooli.xyz,oxygen sensor,My fuel economy has dropped significantly over the last few weeks and the check engine light is on solid. A code reader hinted at the oxygen sensor.
+hperez@raviga.com,oxygen sensor,With my Audi A4: the exhaust smells a bit richer than usual at idle and the revs fluctuate slightly when warm. I suspect a lazy oxygen sensor.
+logan_williams@prestige.com,water pump,"The engine overheats within ten minutes of city driving, even though the radiator feels cool. I'm worried the water pump isn't circulating coolant."
+henry.lopez@hooli.xyz,oxygen sensor,"The engine warning light came on after a long motorway run, though the car still drives normally. It might be the downstream oxygen sensor."
+ibrown@aperture.org,brake pads,Stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected.
+scarlett.hill@sabre.io,starter motor,"In my BYD Atto 3, when I turn the key I just hear a single loud click from the engine bay and nothing turns over. The dash lights are bright, so I think it's the starter motor."
+benjamin_torres@globex.io,brake pads,"There's a rough grinding sound from the front wheels under light braking, and lots of dark dust on the alloys. The brake pads probably need changing."
+matthew_nelson@starkindustries.co,fuel pump,"It struggles to start when the tank is below a quarter full, and sputters slightly going uphill. Feels like a fuel pump problem."
+cameron.bailey37@sabre.io,water pump,With my BMW 3 Series: there's a steady chirp from the belt area and a tiny trickle of coolant underneath the engine. A friend mentioned it might be the water pump.
+avery.taylor@tailspintoys.com,water pump,With my Hyundai i30: there's a steady chirp from the belt area and a tiny trickle of coolant underneath the engine. A friend mentioned it might be the water pump.
+hannah.stewart@starkindustries.co,spark plug,"There's an occasional misfire when accelerating in a high gear, though it idles smoothly. Could be a fouled spark plug."
+quinn.king@aperture.org,radiator,"The temperature gauge crept up into the red while stuck in traffic, and there was a faint sweet smell coming from the radiator."
+quinn.rivera@tyrell.com,brake pads,"With my BYD Atto 3: there's a rough grinding sound from the front wheels under light braking, and lots of dark dust on the alloys. The brake pads probably need changing."
+lincoln.hall61@lexcorp.com,brake pads,My BYD Seal: stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected.
+jcarter@aviato.co,ignition coil,"After driving through heavy rain, the Ford Focus started running very roughly and chugging at low revs. Possibly moisture in an ignition coil."
+emily.turner@adventureworks.io,AC compressor,"There's a loud rattling whine from the engine bay whenever the air conditioning is switched on, and it stops as soon as I turn AC off. Sounds like the AC compressor."
+liam_morales@peterman.net,brake master cylinder,"On my BYD Atto 3, the brake pedal feels soft and spongy even after the system was bled, and there's no obvious leak at the wheels. Could it be the brake master cylinder?"
+daniel.netops@aviato.co,water pump,"The engine overheats within ten minutes of city driving, even though the radiator feels cool. I'm worried the water pump isn't circulating coolant."
+victoria.baker@fourthcoffee.co,oxygen sensor,The exhaust smells a bit richer than usual at idle and the revs fluctuate slightly when warm. I suspect a lazy oxygen sensor.
+thomas.support@aperture.org,spark plug,Cold starts take much longer than usual and the engine hiccups at low RPM. It's probably overdue a new set of spark plugs.
+drew_adams@aviato.co,ignition coil,"After driving through heavy rain, the Vauxhall Corsa started running very roughly and chugging at low revs. Possibly moisture in an ignition coil."
+logan.moore51@kramerica.org,spark plug,Cold starts take much longer than usual and the engine hiccups at low RPM. It's probably overdue a new set of spark plugs.
+carter.mitchell@umbrellacorp.org,cooling fan,There's a loud humming vibration from the front grille whenever the AC is on or the car sits at lights. It sounds like the cooling fan is unbalanced.
+jturner@sterlingcooper.com,brake pads,"There's a rough grinding sound from the front wheels under light braking, and lots of dark dust on the alloys. The brake pads probably need changing."
+dscott@raviga.com,brake master cylinder,"In my Audi A4, when I hold my foot on the brake at traffic lights, the pedal slowly sinks toward the floor. I suspect the brake master cylinder is bypassing internally."
+cwhite@umbrellacorp.org,AC compressor,"When I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+dwilliams@piedpiper.io,ABS module,"With my Fiat 500: the ABS light stays on permanently after startup, though normal braking still feels okay. I'd like the ABS module scanned for faults."
+jcampbell@aviato.co,thermostat,"My car overheated on a short hill climb, and the top radiator hose was boiling hot while the bottom hose stayed cold. Probably a faulty thermostat."
+matthew.peterson@piedpiper.io,spark plug,"With my Mercedes A-Class: there's an occasional misfire when accelerating in a high gear, though it idles smoothly. Could be a fouled spark plug."
+blake.jackson43@acmecorp.com,ABS module,With my BYD Seal: the ABS and traction control warning lights both came on after a wet drive and haven't turned off since. I think the ABS module needs checking.
+dylan_allen@prestige.com,ignition coil,It shakes noticeably at idle and lacks power when pulling away from a roundabout. A garage previously mentioned the ignition coil pack might be getting weak.
+ethan.it@tailspintoys.com,shock absorber,There's a dull clunking noise from the front corner over rough tarmac and the tyre edge is wearing unevenly. Could be a bad shock absorber.
+leo.brown56@dundermifflin.com,catalytic converter,I'm hearing a metallic rattling sound from underneath the Toyota Corolla whenever I go over bumps or rev lightly at idle. I think the catalytic converter core is loose.
+john.it@dundermifflin.com,thermostat,"In my Kia Sportage, the temperature gauge takes ages to reach normal and the cabin heater only blows lukewarm air. I think the thermostat is stuck open."
+qjones@prestige.com,ignition coil,My BYD Seal: it shakes noticeably at idle and lacks power when pulling away from a roundabout. A garage previously mentioned the ignition coil pack might be getting weak.
+nathan.support@acmecorp.com,thermostat,"My Renault Clio: on the motorway the engine warms up fine, then suddenly spikes toward hot before dropping back down. It seems like the thermostat is sticking."
+olivia.ops@peterman.net,spark plug,Cold starts take much longer than usual and the engine hiccups at low RPM. It's probably overdue a new set of spark plugs.
+drew.jackson@tailspintoys.com,battery,"My Vauxhall Corsa: the interior lights barely come on when I unlock the doors in the morning, and it won't start without a booster pack. Definitely seems like a weak battery."
+lgarcia@massivedynamic.com,brake master cylinder,I noticed a damp trail of fluid down the bulkhead just below the reservoir. I'm worried the brake master cylinder is leaking.
+drew_moore@woodgrove.org,cooling fan,"While waiting in a drive-thru, the overheat warning chimed and the cooling fan wasn't spinning at all."
+liam.ops@contoso.org,alternator,"The battery warning light keeps flickering on the dash while driving, and the headlights dim noticeably at idle. I suspect the alternator isn't charging properly."
+jack_robinson@soylent.com,clutch assembly,"When I accelerate hard in third or fourth gear, the engine revs jump up without the Opel Astra picking up speed. I think the clutch assembly is slipping."
+alopez@peterman.net,shock absorber,I noticed an oily stain running down the body of the rear strut while checking my tyre pressures. Looks like the shock absorber is leaking.
+quinn.gonzalez@hooli.xyz,brake master cylinder,I noticed a damp trail of fluid down the bulkhead just below the reservoir. I'm worried the brake master cylinder is leaking.
+logan_cruz@woodgrove.org,spark plug,Cold starts take much longer than usual and the engine hiccups at low RPM. It's probably overdue a new set of spark plugs.
+sarah.perez@contoso.org,shock absorber,There's a dull clunking noise from the front corner over rough tarmac and the tyre edge is wearing unevenly. Could be a bad shock absorber.
+drew.murphy31@weyland.co.uk,oxygen sensor,With my Audi A4: there's a slight hesitation when cold and the emissions light won't clear. Could the oxygen sensor be faulty?
+joshua.lewis@fabrikam.net,cooling fan,"While waiting in a drive-thru, the overheat warning chimed and the cooling fan wasn't spinning at all."
+henry.netops@adventureworks.io,battery,"If I leave the car parked for more than two days, the battery goes completely flat and needs a jump start."
+rachel.voice@blackmesa.io,oxygen sensor,"The engine warning light came on after a long motorway run, though the Vauxhall Corsa still drives normally. It might be the downstream oxygen sensor."
+andrew.brown@hooli.xyz,battery,The engine cranks very slowly on cold mornings and the trip computer resets itself. It looks like the battery is on its way out.
+lucas.it@lexcorp.com,alternator,"My Peugeot 208: the battery warning light keeps flickering on the dash while driving, and the headlights dim noticeably at idle. I suspect the alternator isn't charging properly."
+chloe.telecom@florrick.net,clutch assembly,With my Vauxhall Corsa: the pedal shudders when I pull away in traffic and there's a faint burning smell after hill starts. Definitely seems like the clutch assembly.
+joseph.collins27@starkindustries.co,cooling fan,"While waiting in a drive-thru, the overheat warning chimed and the cooling fan wasn't spinning at all."
+jordan_torres@fabrikam.net,spark plug,Cold starts take much longer than usual and the engine hiccups at low RPM. It's probably overdue a new set of spark plugs.
+icook@sabre.io,water pump,I heard a rattling noise near the timing cover and spotted dried coolant crust below the pulley. Looks like the water pump is weeping.
+emma.allen@blueyonder.com,battery,"The interior lights barely come on when I unlock the doors in the morning, and it won't start without a booster pack. Definitely seems like a weak battery."
+cameron.murphy97@aviato.co,shock absorber,With my Volkswagen Golf: there's a dull clunking noise from the front corner over rough tarmac and the tyre edge is wearing unevenly. Could be a bad shock absorber.
+caleb.nelson@hooli.xyz,fuel injector,"Under light throttle around 40 mph, the car surges and feels jerky, and the check engine light flashed briefly. Could be a clogged fuel injector."
+liam.torres@sterlingcooper.com,fuel pump,"It struggles to start when the tank is below a quarter full, and sputters slightly going uphill. Feels like a fuel pump problem."
+elijah_gonzalez@hooli.xyz,AC compressor,"My Skoda Octavia: when I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+logan.nguyen61@florrick.net,battery,"In my Renault Clio, the engine cranks very slowly on cold mornings and the trip computer resets itself. It looks like the battery is on its way out."
+lauren.telecom@endframe.net,ignition coil,"In my BYD Atto 3, the engine misfires badly under load, especially when overtaking or climbing a hill, and the amber engine light is flashing. I think an ignition coil has failed."
+christopher.morales@endframe.net,ABS module,The ABS and traction control warning lights both came on after a wet drive and haven't turned off since. I think the ABS module needs checking.
+megan_williams@piedpiper.io,oxygen sensor,"The engine warning light came on after a long motorway run, though the Nissan Qashqai still drives normally. It might be the downstream oxygen sensor."
+joseph.edwards@northwind.com,spark plug,"In my Mazda 3, the engine stumbled slightly a couple of times on the motorway and then cleared up. I'd like to have each spark plug checked."
+emma_peterson@peterman.net,fuel pump,"The engine cranks normally but refuses to fire, and I can't hear the usual brief hum from the back seat when I turn the key. I think the fuel pump is dead."
+william.netops@lexcorp.com,thermostat,"In my Mazda 3, the heater blows cold whenever I'm cruising at steady speed, and fuel economy has dropped slightly. I suspect the thermostat isn't closing properly."
+ahernandez@litware.io,AC compressor,With my Seat Leon: I pressed the AC button on a warm afternoon and only hot air came out of the vents. I can't hear the AC compressor clutch engaging.
+sophia.it@woodgrove.org,cooling fan,"My Opel Astra: the temperature climbs as soon as I hit stop-start traffic, even though it stays completely normal on the open road. I can't hear the cooling fan kicking in."
+christopher.support@fabrikam.net,brake pads,I'm getting a high-pitched metallic screech every time I slow down for a junction. I think the brake pads are worn down to the indicators.
+parker.morgan95@acmecorp.com,clutch assembly,"When I accelerate hard in third or fourth gear, the engine revs jump up without the car picking up speed. I think the clutch assembly is slipping."
+andrew.voice@woodgrove.org,battery,"If I leave the car parked for more than two days, the battery goes completely flat and needs a jump start."
+christopher.harris14@weyland.co.uk,ignition coil,"The engine misfires badly under load, especially when overtaking or climbing a hill, and the amber engine light is flashing. I think an ignition coil has failed."
+isabella.phillips@raviga.com,oxygen sensor,"The engine warning light came on after a long motorway run, though the car still drives normally. It might be the downstream oxygen sensor."
+josiah.cruz@hooli.xyz,radiator,"With my Mazda 3: the temperature gauge crept up into the red while stuck in traffic, and there was a faint sweet smell coming from the radiator."
+tgomez@vandelay.com,shock absorber,I noticed an oily stain running down the body of the rear strut while checking my tyre pressures. Looks like the shock absorber is leaking.
+aaron_ortiz@woodgrove.org,clutch assembly,It's become really difficult to get the BMW 3 Series into first or reverse when stopped at the lights. It feels like the clutch assembly isn't disengaging properly.
+elijah.helpdesk@raviga.com,radiator,"In my Fiat 500, I noticed a small puddle of coloured fluid under the front bumper after parking. Looking under the bonnet, the radiator looks damp along the bottom seam."
+parker_nelson@florrick.net,clutch assembly,The biting point is right at the very top of the pedal travel and the pedal feels unusually heavy. Time to look at the clutch assembly.
+andrew_jones@tailspintoys.com,shock absorber,"In my Volvo XC40, the car bounces two or three times after going over a speed bump, and feels floaty on winding country roads. I suspect a worn shock absorber."
+josiah.cruz67@blackmesa.io,clutch assembly,"When I accelerate hard in third or fourth gear, the engine revs jump up without the Volvo XC40 picking up speed. I think the clutch assembly is slipping."
+victoria.support@prestige.com,alternator,"On my Audi A4, after driving for twenty minutes, all the interior lights flicker and the voltage drops. It feels like an alternator issue."
+logan.stewart@northwind.com,radiator,My coolant level drops every couple of weeks and I can see a small damp patch on the fins of the radiator.
+hbrown@wayneenterprises.com,clutch assembly,It's become really difficult to get the Peugeot 208 into first or reverse when stopped at the lights. It feels like the clutch assembly isn't disengaging properly.
+scarlett_cook@contoso.org,fuel pump,"With my Nissan Qashqai: the engine cranks normally but refuses to fire, and I can't hear the usual brief hum from the back seat when I turn the key. I think the fuel pump is dead."
+john.morales44@dundermifflin.com,radiator,"I noticed a small puddle of coloured fluid under the front bumper after parking. Looking under the bonnet, the radiator looks damp along the bottom seam."
+ccollins@hooli.xyz,oxygen sensor,My fuel economy has dropped significantly over the last few weeks and the check engine light is on solid. A code reader hinted at the oxygen sensor.
+henry_cruz@raviga.com,oxygen sensor,With my Honda Civic: my fuel economy has dropped significantly over the last few weeks and the check engine light is on solid. A code reader hinted at the oxygen sensor.
+casey.diaz1@piedpiper.io,oxygen sensor,There's a slight hesitation when cold and the emissions light won't clear. Could the oxygen sensor be faulty?
+abigail.telecom@florrick.net,cooling fan,"As soon as I start the engine from cold, the cooling fan runs loudly at full speed and doesn't shut off until I turn the ignition off."
+lincoln.ops@massivedynamic.com,thermostat,"In my BMW 3 Series, the heater blows cold whenever I'm cruising at steady speed, and fuel economy has dropped slightly. I suspect the thermostat isn't closing properly."
+emily.helpdesk@contoso.org,thermostat,"On the motorway the engine warms up fine, then suddenly spikes toward hot before dropping back down. It seems like the thermostat is sticking."
+sarah.murphy51@contoso.org,cooling fan,"In my Honda Civic, while waiting in a drive-thru, the overheat warning chimed and the cooling fan wasn't spinning at all."
+chloe.johnson98@tailspintoys.com,brake pads,Stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected.
+amanda.it@sabre.io,thermostat,The temperature gauge takes ages to reach normal and the cabin heater only blows lukewarm air. I think the thermostat is stuck open.
+alex.netops@sterlingcooper.com,thermostat,"My car overheated on a short hill climb, and the top radiator hose was boiling hot while the bottom hose stayed cold. Probably a faulty thermostat."
+athompson@florrick.net,catalytic converter,"The car feels down on power above 3,000 RPM and the emissions warning light is illuminated. I'm worried the catalytic converter is partially blocked."
+chris.telecom@aperture.org,brake pads,"My Audi A4: I get a single chirp when braking at the end of my street after a wet night, and the front brake pads look very thin through the wheel spokes."
+luke_mitchell@lockhartgardner.org,thermostat,"My car overheated on a short hill climb, and the top radiator hose was boiling hot while the bottom hose stayed cold. Probably a faulty thermostat."
+nevans@litware.io,fuel pump,"The engine cranks normally but refuses to fire, and I can't hear the usual brief hum from the back seat when I turn the key. I think the fuel pump is dead."
+asher.admin@woodgrove.org,oxygen sensor,My fuel economy has dropped significantly over the last few weeks and the check engine light is on solid. A code reader hinted at the oxygen sensor.
+dwright@sabre.io,brake pads,My Volkswagen Golf: I'm getting a high-pitched metallic screech every time I slow down for a junction. I think the brake pads are worn down to the indicators.
+andrew.ramirez@cyberdyne.net,water pump,"In my Renault Clio, there's a steady chirp from the belt area and a tiny trickle of coolant underneath the engine. A friend mentioned it might be the water pump."
+jturner@lexcorp.com,AC compressor,"On my Renault Megane, the vents blow cool for a few minutes and then turn warm again in slow traffic. Maybe the AC compressor is cycling too often or failing."
+gabriel_anderson@starkindustries.co,fuel pump,"It struggles to start when the tank is below a quarter full, and sputters slightly going uphill. Feels like a fuel pump problem."
+elijah.cooper@umbrellacorp.org,AC compressor,"On my BYD Seal, when I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+asher_murphy@kramerica.org,fuel pump,"Under hard acceleration on the slip road, the car hesitates and loses power as if it's starved of fuel. Maybe the fuel pump is weakening."
+theodore.scott@umbrellacorp.org,spark plug,"In my Kia Sportage, the engine stumbled slightly a couple of times on the motorway and then cleared up. I'd like to have each spark plug checked."
+nathan.cook97@fabrikam.net,oxygen sensor,"The engine warning light came on after a long motorway run, though the car still drives normally. It might be the downstream oxygen sensor."
+leo.lopez16@massivedynamic.com,shock absorber,"The car bounces two or three times after going over a speed bump, and feels floaty on winding country roads. I suspect a worn shock absorber."
+athompson@initech.net,oxygen sensor,"The engine warning light came on after a long motorway run, though the car still drives normally. It might be the downstream oxygen sensor."
+ethan.murphy@tailspintoys.com,spark plug,With my Nissan Qashqai: the engine stumbled slightly a couple of times on the motorway and then cleared up. I'd like to have each spark plug checked.
+aaron.thomas17@treyresearch.net,AC compressor,"In my Volvo XC40, when I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+rjackson@prestige.com,radiator,With my Vauxhall Corsa: steam started coming from behind the front grille on the bypass. I pulled over straight away and saw coolant dripping from the radiator.
+hannah_rodriguez@oscorp.net,ignition coil,"The engine misfires badly under load, especially when overtaking or climbing a hill, and the amber engine light is flashing. I think an ignition coil has failed."
+lmorris@starkindustries.co,oxygen sensor,"The engine warning light came on after a long motorway run, though the Volkswagen Golf still drives normally. It might be the downstream oxygen sensor."
+hayden_reyes@litware.io,brake master cylinder,"Braking feels inconsistent—sometimes firm, sometimes dropping low before catching. It feels like a failing brake master cylinder."
+hayden.admin@aperture.org,AC compressor,"On my Fiat 500, when I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+victoria.thompson@wayneenterprises.com,cooling fan,"While waiting in a drive-thru, the overheat warning chimed and the cooling fan wasn't spinning at all."
+lauren_lewis@sabre.io,fuel injector,The engine idles roughly at the lights and there's a faint smell of unburnt fuel from the exhaust. I suspect a leaking fuel injector.
+rachel.nelson47@cyberdyne.net,catalytic converter,"In my Renault Megane, there's a noticeable rotten-egg smell coming from the exhaust after a brisk drive, and the engine feels slightly choked on the bypass. Possibly the catalytic converter."
+sarah.telecom@initech.net,AC compressor,"When I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+aria_martin@starkindustries.co,spark plug,The engine stumbled slightly a couple of times on the motorway and then cleared up. I'd like to have each spark plug checked.
+rachel.admin@initech.net,clutch assembly,"When I accelerate hard in third or fourth gear, the engine revs jump up without the Mazda 3 picking up speed. I think the clutch assembly is slipping."
+dylan.hernandez@initech.net,clutch assembly,It's become really difficult to get the Ford Focus into first or reverse when stopped at the lights. It feels like the clutch assembly isn't disengaging properly.
+anthony.ortiz@raviga.com,ABS module,"The ABS light stays on permanently after startup, though normal braking still feels okay. I'd like the ABS module scanned for faults."
+morgan_cooper@prestige.com,brake pads,Stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected.
+james_rodriguez@tailspintoys.com,alternator,"There's a faint whining noise from the front of the engine that rises with RPM, and my battery keeps going flat overnight. Could it be the alternator?"
+logan.bailey41@sterlingcooper.com,spark plug,My Kia Sportage: cold starts take much longer than usual and the engine hiccups at low RPM. It's probably overdue a new set of spark plugs.
+tperez@massivedynamic.com,ignition coil,"On my Nissan Qashqai, the engine misfires badly under load, especially when overtaking or climbing a hill, and the amber engine light is flashing. I think an ignition coil has failed."
+logan.campbell75@massivedynamic.com,fuel injector,"I'm hearing a loud ticking sound from the top of the engine that wasn't there before, and my MPG has dropped noticeably. Maybe a noisy fuel injector?"
+elijah_johnson@sterlingcooper.com,AC compressor,With my Mercedes A-Class: the vents blow cool for a few minutes and then turn warm again in slow traffic. Maybe the AC compressor is cycling too often or failing.
+asmith@aviato.co,thermostat,"On the motorway the engine warms up fine, then suddenly spikes toward hot before dropping back down. It seems like the thermostat is sticking."
+jthomas@aviato.co,water pump,"In my Ford Focus, I heard a rattling noise near the timing cover and spotted dried coolant crust below the pulley. Looks like the water pump is weeping."
+megan.admin@umbrellacorp.org,alternator,"With my Renault Megane: after driving for twenty minutes, all the interior lights flicker and the voltage drops. It feels like an alternator issue."
+daniel.admin@adventureworks.io,brake caliper,"My Kia Sportage: the car pulls noticeably to the left when I brake firmly, and the front-left wheel feels much hotter than the others after a drive. Maybe a sticking brake caliper?"
+owen_campbell@cyberdyne.net,brake caliper,"The car pulls noticeably to the left when I brake firmly, and the front-left wheel feels much hotter than the others after a drive. Maybe a sticking brake caliper?"
+megan.walker69@fabrikam.net,water pump,I heard a rattling noise near the timing cover and spotted dried coolant crust below the pulley. Looks like the water pump is weeping.
+caleb.jones78@blueyonder.com,brake pads,I'm getting a high-pitched metallic screech every time I slow down for a junction. I think the brake pads are worn down to the indicators.
+sophia.turner@oscorp.net,AC compressor,"When I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+henry.rodriguez@globex.io,ignition coil,"On my BYD Atto 3, the engine misfires badly under load, especially when overtaking or climbing a hill, and the amber engine light is flashing. I think an ignition coil has failed."
+jack_rodriguez@raviga.com,brake caliper,"After releasing the handbrake, one rear wheel drags for a moment before letting go with a clunk. Sounds like a seized brake caliper."
+ella_morris@aviato.co,brake master cylinder,"On my Honda Civic, the brake pedal feels soft and spongy even after the system was bled, and there's no obvious leak at the wheels. Could it be the brake master cylinder?"
+mortiz@aperture.org,water pump,"The engine overheats within ten minutes of city driving, even though the radiator feels cool. I'm worried the water pump isn't circulating coolant."
+jordan.support@aperture.org,thermostat,"My car overheated on a short hill climb, and the top radiator hose was boiling hot while the bottom hose stayed cold. Probably a faulty thermostat."
+jaxon.taylor43@treyresearch.net,battery,"If I leave the car parked for more than two days, the battery goes completely flat and needs a jump start."
+jordan.flores63@umbrellacorp.org,catalytic converter,"There's a noticeable rotten-egg smell coming from the exhaust after a brisk drive, and the engine feels slightly choked on the bypass. Possibly the catalytic converter."
+ogarcia@weyland.co.uk,thermostat,"On the motorway the engine warms up fine, then suddenly spikes toward hot before dropping back down. It seems like the thermostat is sticking."
+sgonzalez@adventureworks.io,clutch assembly,The biting point is right at the very top of the pedal travel and the pedal feels unusually heavy. Time to look at the clutch assembly.
+elijah.telecom@vandelay.com,AC compressor,"When I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+mgutierrez@lexcorp.com,cooling fan,"The temperature climbs as soon as I hit stop-start traffic, even though it stays completely normal on the open road. I can't hear the cooling fan kicking in."
+lmartin@aperture.org,spark plug,The car feels sluggish off the line and fuel consumption has crept up over the past month. I think the spark plugs are worn out.
+emily_taylor@sterlingcooper.com,fuel pump,"The engine cranks normally but refuses to fire, and I can't hear the usual brief hum from the back seat when I turn the key. I think the fuel pump is dead."
+alewis@kramerica.org,radiator,"My BYD Seal: the temperature gauge crept up into the red while stuck in traffic, and there was a faint sweet smell coming from the radiator."
+ava.clark9@litware.io,clutch assembly,The biting point is right at the very top of the pedal travel and the pedal feels unusually heavy. Time to look at the clutch assembly.
+megan.netops@lockhartgardner.org,brake caliper,"After releasing the handbrake, one rear wheel drags for a moment before letting go with a clunk. Sounds like a seized brake caliper."
+sarah.edwards10@treyresearch.net,brake caliper,"After releasing the handbrake, one rear wheel drags for a moment before letting go with a clunk. Sounds like a seized brake caliper."
+leo_ramirez@vandelay.com,ignition coil,With my Ford Focus: it shakes noticeably at idle and lacks power when pulling away from a roundabout. A garage previously mentioned the ignition coil pack might be getting weak.
+lauren.thompson80@umbrellacorp.org,alternator,"The battery warning light keeps flickering on the dash while driving, and the headlights dim noticeably at idle. I suspect the alternator isn't charging properly."
+pclark@tailspintoys.com,battery,"If I leave the car parked for more than two days, the battery goes completely flat and needs a jump start."
+jcooper@fabrikam.net,fuel pump,"Under hard acceleration on the slip road, the Hyundai i30 hesitates and loses power as if it's starved of fuel. Maybe the fuel pump is weakening."
+jordan.netops@initech.net,clutch assembly,It's become really difficult to get the car into first or reverse when stopped at the lights. It feels like the clutch assembly isn't disengaging properly.
+liam.king8@sabre.io,clutch assembly,"When I accelerate hard in third or fourth gear, the engine revs jump up without the car picking up speed. I think the clutch assembly is slipping."
+john.diaz46@lexcorp.com,brake pads,With my Honda Civic: I'm getting a high-pitched metallic screech every time I slow down for a junction. I think the brake pads are worn down to the indicators.
+ashley.evans40@weyland.co.uk,shock absorber,With my Opel Astra: I noticed an oily stain running down the body of the rear strut while checking my tyre pressures. Looks like the shock absorber is leaking.
+mia_gutierrez@cyberdyne.net,fuel pump,"On my Volvo XC40, the engine stalled twice at low speed and took ten minutes before it would restart. There's a loud whining coming from near the tank—probably the fuel pump."
+robert.voice@contoso.org,brake caliper,There's a slight dampness of brake fluid around the rear wheel arch and the pedal feels a bit spongy. Could the brake caliper seal be leaking?
+sarah.smith@adventureworks.io,shock absorber,My BYD Atto 3: there's a dull clunking noise from the front corner over rough tarmac and the tyre edge is wearing unevenly. Could be a bad shock absorber.
+ava_parker@piedpiper.io,ignition coil,"After driving through heavy rain, the car started running very roughly and chugging at low revs. Possibly moisture in an ignition coil."
+andrew.thompson33@fourthcoffee.co,starter motor,"In my Seat Leon, it takes three or four turns of the key before the engine finally cranks. The starter motor sounds sluggish and hesitant every morning."
+croberts@wayneenterprises.com,water pump,My BMW 3 Series: there's a steady chirp from the belt area and a tiny trickle of coolant underneath the engine. A friend mentioned it might be the water pump.
+noah.morales@cyberdyne.net,AC compressor,"With my Mercedes A-Class: when I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+jamie.voice@litware.io,fuel pump,"In my Ford Focus, the engine cranks normally but refuses to fire, and I can't hear the usual brief hum from the back seat when I turn the key. I think the fuel pump is dead."
+jpeterson@contoso.org,fuel pump,"It struggles to start when the tank is below a quarter full, and sputters slightly going uphill. Feels like a fuel pump problem."
+osanchez@weyland.co.uk,spark plug,"There's an occasional misfire when accelerating in a high gear, though it idles smoothly. Could be a fouled spark plug."
+gabriel.parker@prestige.com,oxygen sensor,There's a slight hesitation when cold and the emissions light won't clear. Could the oxygen sensor be faulty?
+jjackson@massivedynamic.com,fuel pump,"It struggles to start when the tank is below a quarter full, and sputters slightly going uphill. Feels like a fuel pump problem."
+christopher.flores@sterlingcooper.com,ignition coil,"After driving through heavy rain, the car started running very roughly and chugging at low revs. Possibly moisture in an ignition coil."
+luke_cruz@dundermifflin.com,fuel pump,The engine stalled twice at low speed and took ten minutes before it would restart. There's a loud whining coming from near the tank—probably the fuel pump.
+gphillips@northwind.com,spark plug,The car feels sluggish off the line and fuel consumption has crept up over the past month. I think the spark plugs are worn out.
+mia.support@treyresearch.net,water pump,"The engine overheats within ten minutes of city driving, even though the radiator feels cool. I'm worried the water pump isn't circulating coolant."
+bjones@hooli.xyz,brake caliper,There's a slight dampness of brake fluid around the rear wheel arch and the pedal feels a bit spongy. Could the brake caliper seal be leaking?
+carter_turner@cyberdyne.net,brake pads,"There's a rough grinding sound from the front wheels under light braking, and lots of dark dust on the alloys. The brake pads probably need changing."
+jayden.robinson44@vandelay.com,ignition coil,"The engine misfires badly under load, especially when overtaking or climbing a hill, and the amber engine light is flashing. I think an ignition coil has failed."
+anthony.netops@woodgrove.org,radiator,My coolant level drops every couple of weeks and I can see a small damp patch on the fins of the radiator.
+aaron_diaz@soylent.com,clutch assembly,The pedal shudders when I pull away in traffic and there's a faint burning smell after hill starts. Definitely seems like the clutch assembly.
+cmitchell@globex.io,ignition coil,"The engine misfires badly under load, especially when overtaking or climbing a hill, and the amber engine light is flashing. I think an ignition coil has failed."
+josiah.allen@contoso.org,AC compressor,"In my Honda Civic, when I switch the air con on, the engine idle drops sharply and makes a brief squeal from the belt. I suspect the AC compressor is starting to seize."
+emily.turner42@raviga.com,shock absorber,With my Peugeot 208: there's a dull clunking noise from the front corner over rough tarmac and the tyre edge is wearing unevenly. Could be a bad shock absorber.
+icollins@lockhartgardner.org,water pump,"On my Ford Focus, there's a steady chirp from the belt area and a tiny trickle of coolant underneath the engine. A friend mentioned it might be the water pump."
+john_brown@initech.net,shock absorber,"On my Fiat 500, the car bounces two or three times after going over a speed bump, and feels floaty on winding country roads. I suspect a worn shock absorber."
+caleb.bailey@starkindustries.co,brake master cylinder,"In my Opel Astra, braking feels inconsistent—sometimes firm, sometimes dropping low before catching. It feels like a failing brake master cylinder."
+andrew.support@oscorp.net,fuel pump,"Under hard acceleration on the slip road, the car hesitates and loses power as if it's starved of fuel. Maybe the fuel pump is weakening."
+rgutierrez@cyberdyne.net,water pump,Coolant is leaking slowly from the side of the engine block right after I switch off. Could the water pump seal be gone?
+lucas.martin@woodgrove.org,battery,"If I leave the car parked for more than two days, the battery goes completely flat and needs a jump start."
+harper.martin@acmecorp.com,alternator,"On my BMW 3 Series, after driving for twenty minutes, all the interior lights flicker and the voltage drops. It feels like an alternator issue."
+amanda.smith83@soylent.com,ABS module,My dashboard lit up with the ABS warning symbol and the speedometer briefly dropped to zero. Could be an issue with the ABS module.
+victoria_torres@treyresearch.net,ABS module,"The ABS light stays on permanently after startup, though normal braking still feels okay. I'd like the ABS module scanned for faults."
+benjamin.telecom@contoso.org,thermostat,"My car overheated on a short hill climb, and the top radiator hose was boiling hot while the bottom hose stayed cold. Probably a faulty thermostat."
+christopher.support@lexcorp.com,oxygen sensor,My fuel economy has dropped significantly over the last few weeks and the check engine light is on solid. A code reader hinted at the oxygen sensor.
+hayden.ops@peterman.net,alternator,"There's a faint whining noise from the front of the engine that rises with RPM, and my battery keeps going flat overnight. Could it be the alternator?"
+cameron.ops@fourthcoffee.co,brake master cylinder,"On my Fiat 500, braking feels inconsistent—sometimes firm, sometimes dropping low before catching. It feels like a failing brake master cylinder."
+mason.moore@litware.io,brake pads,I'm getting a high-pitched metallic screech every time I slow down for a junction. I think the brake pads are worn down to the indicators.
+jordan.murphy@globex.io,radiator,"In my Toyota Corolla, my coolant level drops every couple of weeks and I can see a small damp patch on the fins of the radiator."
+nathan.walker@tyrell.com,AC compressor,The vents blow cool for a few minutes and then turn warm again in slow traffic. Maybe the AC compressor is cycling too often or failing.
+dylan.anderson@acmecorp.com,thermostat,"My Kia Sportage: the heater blows cold whenever I'm cruising at steady speed, and fuel economy has dropped slightly. I suspect the thermostat isn't closing properly."
+jstewart@tailspintoys.com,fuel injector,"I'm hearing a loud ticking sound from the top of the engine that wasn't there before, and my MPG has dropped noticeably. Maybe a noisy fuel injector?"
+tbaker@sabre.io,shock absorber,"Under braking, the nose dips sharply and the steering feels less planted over potholes. I'd like the shock absorbers inspected."
+ava_young@florrick.net,spark plug,Cold starts take much longer than usual and the engine hiccups at low RPM. It's probably overdue a new set of spark plugs.
+emily.cook@endframe.net,shock absorber,"On my Fiat 500, there's a dull clunking noise from the front corner over rough tarmac and the tyre edge is wearing unevenly. Could be a bad shock absorber."
+benjamin.netops@fourthcoffee.co,brake caliper,"After releasing the handbrake, one rear wheel drags for a moment before letting go with a clunk. Sounds like a seized brake caliper."
+sgutierrez@hooli.xyz,brake pads,"I get a single chirp when braking at the end of my street after a wet night, and the front brake pads look very thin through the wheel spokes."
+ava.carter@aperture.org,starter motor,With my Seat Leon: it takes three or four turns of the key before the engine finally cranks. The starter motor sounds sluggish and hesitant every morning.
+casey_lee@oscorp.net,fuel injector,My Audi A4: it runs on what feels like three cylinders for the first minute after a cold start before smoothing out. Looks like a sticky fuel injector.
+cameron.morris5@prestige.com,starter motor,It takes three or four turns of the key before the engine finally cranks. The starter motor sounds sluggish and hesitant every morning.
+amanda.lopez13@peterman.net,brake pads,"I get a single chirp when braking at the end of my street after a wet night, and the front brake pads look very thin through the wheel spokes."
+nathan_davis@tyrell.com,cooling fan,There's a loud humming vibration from the front grille whenever the AC is on or the Mazda 3 sits at lights. It sounds like the cooling fan is unbalanced.
+lucas.morales@blackmesa.io,AC compressor,I pressed the AC button on a warm afternoon and only hot air came out of the vents. I can't hear the AC compressor clutch engaging.
+leo.helpdesk@wayneenterprises.com,ABS module,"On my Vauxhall Corsa, the ABS and traction control warning lights both came on after a wet drive and haven't turned off since. I think the ABS module needs checking."
+henry.white@cyberdyne.net,alternator,My lights went faint on the dual carriageway and the radio cut out before the engine stalled. I think the alternator has failed.
+nathan.baker@cyberdyne.net,clutch assembly,My Honda Civic: the biting point is right at the very top of the pedal travel and the pedal feels unusually heavy. Time to look at the clutch assembly.
+anthony.ops@peterman.net,thermostat,"My Volkswagen Golf overheated on a short hill climb, and the top radiator hose was boiling hot while the bottom hose stayed cold. Probably a faulty thermostat."
+isabella_bailey@endframe.net,radiator,"The temperature gauge crept up into the red while stuck in traffic, and there was a faint sweet smell coming from the radiator."
+morgan.green@acmecorp.com,catalytic converter,I'm hearing a metallic rattling sound from underneath the car whenever I go over bumps or rev lightly at idle. I think the catalytic converter core is loose.
+james.nelson@raviga.com,ignition coil,"After driving through heavy rain, the car started running very roughly and chugging at low revs. Possibly moisture in an ignition coil."
+henry.diaz65@soylent.com,brake master cylinder,"The brake pedal feels soft and spongy even after the system was bled, and there's no obvious leak at the wheels. Could it be the brake master cylinder?"
+andrew.thomas3@raviga.com,alternator,"The battery warning light keeps flickering on the dash while driving, and the headlights dim noticeably at idle. I suspect the alternator isn't charging properly."
+djackson@vandelay.com,ABS module,"On my Audi A4, the ABS light stays on permanently after startup, though normal braking still feels okay. I'd like the ABS module scanned for faults."
+hayden.ops@oscorp.net,ignition coil,"After driving through heavy rain, the Volkswagen Golf started running very roughly and chugging at low revs. Possibly moisture in an ignition coil."
+matthew_lopez@treyresearch.net,catalytic converter,"The car feels down on power above 3,000 RPM and the emissions warning light is illuminated. I'm worried the catalytic converter is partially blocked."
+drew.rodriguez73@woodgrove.org,thermostat,The temperature gauge takes ages to reach normal and the cabin heater only blows lukewarm air. I think the thermostat is stuck open.
+evelyn_bailey@starkindustries.co,fuel injector,My Audi A4: the engine idles roughly at the lights and there's a faint smell of unburnt fuel from the exhaust. I suspect a leaking fuel injector.
+jordan.young@vandelay.com,alternator,"There's a faint whining noise from the front of the engine that rises with RPM, and my battery keeps going flat overnight. Could it be the alternator?"
+emily.young61@massivedynamic.com,AC compressor,The vents blow cool for a few minutes and then turn warm again in slow traffic. Maybe the AC compressor is cycling too often or failing.
+jlopez@contoso.org,ABS module,"The ABS light stays on permanently after startup, though normal braking still feels okay. I'd like the ABS module scanned for faults."
+jphillips@cyberdyne.net,cooling fan,"My Toyota Corolla: while waiting in a drive-thru, the overheat warning chimed and the cooling fan wasn't spinning at all."
+sortiz@contoso.org,water pump,"In my BMW 3 Series, I heard a rattling noise near the timing cover and spotted dried coolant crust below the pulley. Looks like the water pump is weeping."
+tjones@starkindustries.co,AC compressor,"There's a loud rattling whine from the engine bay whenever the air conditioning is switched on, and it stops as soon as I turn AC off. Sounds like the AC compressor."
+matthew_ramirez@weyland.co.uk,brake pads,Stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected.
+elijah.it@lockhartgardner.org,fuel pump,"In my Renault Clio, the engine stalled twice at low speed and took ten minutes before it would restart. There's a loud whining coming from near the tank—probably the fuel pump."
+james.parker@lexcorp.com,brake caliper,With my Volvo XC40: there's a slight dampness of brake fluid around the rear wheel arch and the pedal feels a bit spongy. Could the brake caliper seal be leaking?
+andrew.garcia@kramerica.org,battery,"My Renault Clio: I noticed some white powdery corrosion around the terminals, and the stop-start system hasn't worked in weeks. The battery might need replacing."
+joseph_green@acmecorp.com,ABS module,"Under gentle braking on dry tarmac at low speed, the pedal suddenly pulses and makes a buzzing noise. It seems like the ABS module is triggering falsely."
+jthomas@litware.io,starter motor,"On my Renault Clio, when I turn the key I just hear a single loud click from the engine bay and nothing turns over. The dash lights are bright, so I think it's the starter motor."
+thomas.johnson58@initech.net,brake caliper,"After releasing the handbrake, one rear wheel drags for a moment before letting go with a clunk. Sounds like a seized brake caliper."
+parker.peterson35@massivedynamic.com,oxygen sensor,The exhaust smells a bit richer than usual at idle and the revs fluctuate slightly when warm. I suspect a lazy oxygen sensor.
+aria.carter79@sterlingcooper.com,brake pads,"I get a single chirp when braking at the end of my street after a wet night, and the front brake pads look very thin through the wheel spokes."
+dylan_ortiz@hooli.xyz,brake pads,I'm getting a high-pitched metallic screech every time I slow down for a junction. I think the brake pads are worn down to the indicators.
+ryan_hernandez@soylent.com,thermostat,The temperature gauge takes ages to reach normal and the cabin heater only blows lukewarm air. I think the thermostat is stuck open.
+emily.ops@woodgrove.org,thermostat,With my Skoda Octavia: the temperature gauge takes ages to reach normal and the cabin heater only blows lukewarm air. I think the thermostat is stuck open.
+josiah.it@vandelay.com,fuel pump,"With my Toyota Corolla: the engine cranks normally but refuses to fire, and I can't hear the usual brief hum from the back seat when I turn the key. I think the fuel pump is dead."
+scarlett_king@soylent.com,ignition coil,"With my Opel Astra: the engine misfires badly under load, especially when overtaking or climbing a hill, and the amber engine light is flashing. I think an ignition coil has failed."
+henry_diaz@wayneenterprises.com,cooling fan,"As soon as I start the engine from cold, the cooling fan runs loudly at full speed and doesn't shut off until I turn the ignition off."
+grace.martinez37@vandelay.com,radiator,"With my Honda Civic: the temperature gauge crept up into the red while stuck in traffic, and there was a faint sweet smell coming from the radiator."
+syoung@pearsonspecter.com,brake caliper,"On my Mazda 3, I hear a steady squeal from the rear wheel even when I'm not pressing the pedal, and the fuel economy has dropped. I think a brake caliper is binding."
+aallen@oscorp.net,alternator,"With my Mazda 3: after driving for twenty minutes, all the interior lights flicker and the voltage drops. It feels like an alternator issue."
+aramirez@acmecorp.com,water pump,"The engine overheats within ten minutes of city driving, even though the radiator feels cool. I'm worried the water pump isn't circulating coolant."
+amanda.garcia@sabre.io,brake master cylinder,"The brake pedal feels soft and spongy even after the system was bled, and there's no obvious leak at the wheels. Could it be the brake master cylinder?"
+riley.scott90@litware.io,fuel pump,"Under hard acceleration on the slip road, the car hesitates and loses power as if it's starved of fuel. Maybe the fuel pump is weakening."
+rharris@globex.io,starter motor,With my Skoda Octavia: there's a brief grinding sound right as the engine catches on a cold start. I'm worried the starter motor gear is sticking.
+rachel.telecom@piedpiper.io,clutch assembly,"In my Kia Sportage, the biting point is right at the very top of the pedal travel and the pedal feels unusually heavy. Time to look at the clutch assembly."
+taylor.parker@litware.io,cooling fan,"The temperature climbs as soon as I hit stop-start traffic, even though it stays completely normal on the open road. I can't hear the cooling fan kicking in."
+rachel.clark68@dundermifflin.com,radiator,"I noticed a small puddle of coloured fluid under the front bumper after parking. Looking under the bonnet, the radiator looks damp along the bottom seam."
+lincoln_roberts@cyberdyne.net,brake pads,"On my Vauxhall Corsa, stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected."
+hmorgan@dundermifflin.com,oxygen sensor,"On my BYD Atto 3, my fuel economy has dropped significantly over the last few weeks and the check engine light is on solid. A code reader hinted at the oxygen sensor."
+drew.smith@tyrell.com,AC compressor,The vents blow cool for a few minutes and then turn warm again in slow traffic. Maybe the AC compressor is cycling too often or failing.
+morgan_robinson@initech.net,spark plug,"My Seat Leon: there's an occasional misfire when accelerating in a high gear, though it idles smoothly. Could be a fouled spark plug."
+theodore.gomez@globex.io,fuel pump,"On my Renault Megane, the engine stalled twice at low speed and took ten minutes before it would restart. There's a loud whining coming from near the tank—probably the fuel pump."
+matthew.sanchez@kramerica.org,cooling fan,"While waiting in a drive-thru, the overheat warning chimed and the cooling fan wasn't spinning at all."
+john.helpdesk@massivedynamic.com,brake pads,Stopping distance feels a bit longer than usual and the pedal has to travel further down. I'd like the brake pads inspected.
+elopez@raviga.com,brake caliper,"On my Peugeot 208, after releasing the handbrake, one rear wheel drags for a moment before letting go with a clunk. Sounds like a seized brake caliper."
+robert.telecom@prestige.com,brake caliper,There's a slight dampness of brake fluid around the rear wheel arch and the pedal feels a bit spongy. Could the brake caliper seal be leaking?
+gabriel.admin@woodgrove.org,battery,The engine cranks very slowly on cold mornings and the trip computer resets itself. It looks like the battery is on its way out.
+mthompson@pearsonspecter.com,thermostat,"On my Renault Megane, the temperature gauge takes ages to reach normal and the cabin heater only blows lukewarm air. I think the thermostat is stuck open."
+lincoln.adams@piedpiper.io,battery,"My Ford Focus: I noticed some white powdery corrosion around the terminals, and the stop-start system hasn't worked in weeks. The battery might need replacing."
+dylan.it@weyland.co.uk,brake caliper,"On my Honda Civic, I hear a steady squeal from the rear wheel even when I'm not pressing the pedal, and the fuel economy has dropped. I think a brake caliper is binding."

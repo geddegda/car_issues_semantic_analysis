@@ -1,4 +1,3 @@
 openai
 oci_genai_auth
-flask
-pandas
+oracledb
