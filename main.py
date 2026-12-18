@@ -11,26 +11,24 @@ import openai
 
 class SupportRequest(BaseModel):
     customer_name: str
-    submodule: Literal["alternator", "starter motor", "battery", "radiator", "water pump", "thermostat", "cooling fan", "brake caliper", "brake pads", "brake master cylinder","ABS module","fuel pump","fuel injector","ignition coil","spark plug","oxygen sensor","catalytic converter","clutch assembly","shock absorber","AC compressor"]
+    submodule:  str
     priority: Literal["low", "medium", "high", "critical"]
     rationale: str
 
-llm_instructions = "Extract the support request into the schema. Identify customer name. Identify the faulty submodule. Give a criticality using the priority and give a sentence or two maximum to justify your decision about priority and don't make stuff up. Anything brake related is critical and must be investigated immediately and hence is critical. Any comfort module is of low priority."
+llm_instructions = "You are a helpful mechanic, you assess the customer complain and give a criticality using the priority field and justify your decision about priority using the rationale field. You use your tool file_search to make your assessments, you look at prior cases similar to the customer's and match. You also extract the customer name and the submodule most likely related to the issue"
 
 # RAG Tool
 
 tools = [
-            {
-                "type":"file_search", "vector_store_ids": ["vs_phx_atwkb8zh6z2clvdavw52dkvczgo57m2nuohruft9zwg6iv4t"]
-            },
-]
+            {"type":"file_search", "vector_store_ids": ["vs_phx_atwkb8zh6z2clvdavw52dkvczgo57m2nuohruft9zwg6iv4t"]}
+        ,]
 
 
 def load_file():
     with open("uploads/customer_car_issues_1000.csv", "r") as f:
         data = csv.DictReader(f)
-        complaints = [ [{"role":"system","content": llm_instructions}, {"role":"user", "content": row['customer']+" "+row['description']}] for row in data]
-    return complaints
+        list_of_prompts_with_complaints = [ [{"role":"system","content": llm_instructions}, {"role":"user", "content": "This is the customer complain entry:"+row['customer']+" "+row['description']+ " "+row['submodule']}] for row in data]
+    return list_of_prompts_with_complaints
 
 #Coroutines calling into model
 
@@ -49,17 +47,26 @@ async def main(inputs, tools):
     return await asyncio.gather(*tasks)
 
 def kick_off_assessments(complaints, tools):
-    complaints_assessments = asyncio.run(main(complaints[0:100], tools))
-    return complaints_assessments, [{
-                            "customer":complaint_assessment.customer_name, 
-                            "submodule":complaint_assessment.submodule,
-                            "priority":complaint_assessment.priority,
-                            "rationale":complaint_assessment.rationale,}
-                            for complaint_assessment in complaints_assessments]
+    complaints_assessments = asyncio.run(main(complaints[0:140], tools))
+    return [{"customer":complaint_assessment.customer_name, 
+             "submodule":complaint_assessment.submodule,
+             "priority":complaint_assessment.priority,
+             "rationale":complaint_assessment.rationale,} for complaint_assessment in complaints_assessments]
 
-#Start Program
-complaints = load_file()
-complaints_assessments, prio_customers = kick_off_assessments(complaints, tools)
+#Get the list of prompts
+list_of_prompts_with_complaints = load_file()
+
+#Start the program, send all the prompts to LLM and gather the assessments
+list_of_complaints_assessed = kick_off_assessments(list_of_prompts_with_complaints, tools)
 
 #Save to DB
-autonomous_db.store_complaints(prio_customers)
+with autonomous_db.connection as connection:
+    with connection.cursor() as cursor:
+        print("Kicking off a save in ADB")
+        try:
+            cursor.executemany("""insert into guillaume.complaints_assessments (id, customer, submodule, priority, rationale) values (seq_complaints.NEXTVAL, :customer, :submodule, :priority, :rationale)""", list_of_complaints_assessed)
+        except Exception as e:
+            print(e)
+        else:
+            print(cursor.rowcount, "Rows inserted")
+    connection.commit()
